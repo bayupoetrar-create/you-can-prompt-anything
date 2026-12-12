@@ -1,6 +1,30 @@
-# 🎬 You Can Prompt Anything!
+<p align="center">
+  <img src="assets/hero.jpg" alt="You Can Prompt Anything! A surreal fashion editorial: a model in a gown made of glowing film strips on a salt lake at dusk" width="100%">
+</p>
 
-**How the winners of Higgsfield's million-dollar AI film contests actually work — measured, not guessed.**
+<h1 align="center">You Can Prompt Anything!</h1>
+
+<p align="center">
+  <b>How the winners of Higgsfield's million-dollar AI film contests actually work. Measured, not guessed.</b>
+</p>
+
+<p align="center">
+  <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-ff7a66?style=for-the-badge">
+  <img alt="34 winning films" src="https://img.shields.io/badge/films%20measured-34-16224d?style=for-the-badge">
+  <img alt="9,758 video clips" src="https://img.shields.io/badge/video%20clips-9%2C758-16224d?style=for-the-badge">
+  <img alt="21,744 images" src="https://img.shields.io/badge/images-21%2C744-16224d?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="#-install-in-10-seconds">Install</a> ·
+  <a href="#-what-it-does">What it does</a> ·
+  <a href="#-the-workflow">Workflow</a> ·
+  <a href="#-what-we-found">Findings</a> ·
+  <a href="#-whats-inside">Contents</a> ·
+  <a href="#-faq">FAQ</a>
+</p>
+
+---
 
 Everyone has a theory about how to make a good AI film. *"Always use start frames." "Never go past 5 seconds." "Extend is the secret."*
 
@@ -32,23 +56,25 @@ Claude loads the `higgsfield-film-bible` skill by itself. You can also call it d
 
 ## 🧠 What it does
 
-**It detects the right method for your case.** Describe your film, ad or scene, and the skill tells you which approach fits, with evidence from real winners:
+**It detects the right method for your case.** Describe your film, ad or scene, and the skill tells you which approach fits, with evidence from real winners. Most winners are hybrids, so the answer is usually a mix.
 
-| If your project looks like this… | …the winners mostly did this |
-|---|---|
-| Recurring characters across many scenes | **Elements** (reusable character/location/prop references) |
-| Strong, specific look per shot | **Still images as references** (not as start frames) |
-| One long continuous action | **Video-reference continuation** from the previous clip |
-| Fast coverage of a dialogue scene | **Multi-shot prompts** in a single generation |
-| A bit of everything | **Hybrid** — which is what almost every winner actually did |
+<p align="center"><img src="assets/panel-detector.webp" alt="Method detector: case on the left, the method winners used on the right, with example films" width="100%"></p>
 
 **It writes prompts the way winners write them.** Long, structured, sectioned prompts (the median winning video prompt is about **6,250 characters**), with a ready skeleton.
 
-**It gives you the working order.** Script → sheets → Elements → stills → video → fixes, with what to lock before you spend credits.
+**It gives you the working order**, with what to lock before you spend credits.
 
 ---
 
-## 📊 What we found (the fun part)
+## 🎞️ The workflow
+
+<p align="center"><img src="assets/panel-workflow.webp" alt="Seven-step workflow: script, image assets, lock identity, scene stills, video, continue and fix, finish" width="100%"></p>
+
+---
+
+## 📊 What we found
+
+<p align="center"><img src="assets/panel-numbers.webp" alt="Share of 9,758 winning video clips by method: still reference 63%, Elements 50%, multi-shot 35%, video reference 24%, start frame 5%, end frame 1%" width="100%"></p>
 
 From **9,758 video clips** and **21,744 images** across the 34 winning films:
 
@@ -92,11 +118,36 @@ python3 scripts/fetch_project.py nue_nue listen-to-meh
 
 ---
 
+## ❓ FAQ
+
+**Do I need a Higgsfield account?** To generate, yes. To read the methods, prompts and numbers, no.
+
+**Does the plugin spend my credits?** Not by itself. The skill plans and writes prompts; it asks before anything is generated.
+
+**Is this only for films?** The data comes from films, but the reference notes also cover product shots, ads and UGC workflows.
+
+**Why are some notes in Indonesian?** The research was written in Indonesian first. The skill, the data and all sample prompts work the same either way, and Claude reads both.
+
+**Will the numbers go stale?** Models, prices and limits change. The method shares are a snapshot from 12 December 2026; check the live model list before spending credits.
+
+## 🗺️ Roadmap
+
+- [x] 34 contest winners: methods, stack and sample prompts
+- [x] Method detector skill and dashboard
+- [ ] Higgsfield Originals (Hell Grind, Cully Hill Boys, Zephyr and more) as a second data set
+- [ ] English versions of the reference notes
+
+## 🤝 Contributing
+
+Found a mistake in a number, or a film that should be here? Open an issue with the project link. Pull requests that add measured data (not opinions) are welcome.
+
+---
+
 ## 🙏 Credits and fair use
 
 All numbers were measured from **public project assets on higgsfield.ai** on 12 December 2026. Sample prompts belong to their creators and are shown with the creator's name and a link to the original project, for learning purposes.
 
-This repository contains **no full raw dumps, no videos and no film images**. Reference notes and some prompt text are in Indonesian.
+This repository contains **no full raw dumps, no videos and no film images**. The cover images were generated for this project. Reference notes and some prompt text are in Indonesian.
 
 If you are a creator and want your samples removed, open an issue and they will be taken down.
 
@@ -104,4 +155,6 @@ This project is **not affiliated with Higgsfield**.
 
 ---
 
-**Go make something. You can prompt anything!** ✨
+<p align="center"><img src="assets/cover-alt.jpg" alt="Alternate cover: the same film-strip gown, closer" width="70%"></p>
+
+<p align="center"><b>Go make something. You can prompt anything!</b> ✨</p>
