@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Higgsfield winners board</title>
+<meta name="claude:search" content="Dashboard of 34 winning films from two Higgsfield AI film contests, with each project's generation method measured from its public assets: Elements, scene stills, start frames, video continuation, multi-shot. Type a film brief and a rule-based detector suggests which method mix to use, shows the closest winning projects and a prompt skeleton. Also a sortable method table and a production workflow. Indonesian interface, light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: production binder. Sticky tab bar, one working view at a time; method colours are the legend used everywhere. */
+:root{
+  --bg:#f3f4f6; --surface:#ffffff; --sunk:#e9ebef; --ink:#151a22; --muted:#5a6473; --line:#d6dae1;
+  --accent:#1d3f8f; --accent-ink:#ffffff;
+  --m-el:#2563eb; --m-st:#0d9488; --m-ms:#7c3aed; --m-ch:#d97706; --m-sf:#db2777; --m-se:#64748b; --m-ve:#4d7c0f;
+  --good:#15803d; --warn:#b45309;
+  --display:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#10141b; --surface:#181e28; --sunk:#0c1016; --ink:#e7ebf2; --muted:#98a3b3; --line:#2b3442;
+    --accent:#8fb0ff; --accent-ink:#0c1220;
+    --m-el:#6b9bff; --m-st:#35c2b3; --m-ms:#a98bff; --m-ch:#f0a53a; --m-sf:#f472b6; --m-se:#94a3b8; --m-ve:#9bcb4a;
+    --good:#4ade80; --warn:#fbbf24; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10141b; --surface:#181e28; --sunk:#0c1016; --ink:#e7ebf2; --muted:#98a3b3; --line:#2b3442;
+  --accent:#8fb0ff; --accent-ink:#0c1220;
+  --m-el:#6b9bff; --m-st:#35c2b3; --m-ms:#a98bff; --m-ch:#f0a53a; --m-sf:#f472b6; --m-se:#94a3b8; --m-ve:#9bcb4a;
+  --good:#4ade80; --warn:#fbbf24; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:26px;font-weight:700}
+h2{font-size:20px;font-weight:700}
+h3{font-size:15px;font-weight:700;font-family:var(--body)}
+p{margin:0}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.top{padding:22px 0 10px}
+header.top p{color:var(--muted);max-width:70ch;margin-top:6px}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto}
+nav.tabs a{padding:11px 14px;text-decoration:none;color:var(--muted);font-weight:600;border-bottom:3px solid transparent;white-space:nowrap}
+nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+main{padding:20px 0 60px}
+section.view{display:none;flex-direction:column;gap:18px}
+section.view.on{display:flex}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.muted{color:var(--muted)} .small{font-size:13px}
+.grid2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px}
+@media (max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:8px;background:var(--sunk);color:var(--ink);font:inherit;padding:10px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.chip.ex{border-style:dashed;color:var(--muted)}
+.btn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line)}
+.stack{display:flex;flex-direction:column;gap:12px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bar{display:flex;height:14px;border-radius:4px;overflow:hidden;background:var(--sunk)}
+.bar span{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:baseline}
+.rec{display:grid;grid-template-columns:150px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:14px}
+.rec .track{height:10px;background:var(--sunk);border-radius:5px;overflow:hidden}
+.rec .track i{display:block;height:100%}
+.rec b{font-variant-numeric:tabular-nums;text-align:right}
+.why li{margin:3px 0}
+ul,ol{margin:0;padding-left:20px}
+pre{font-family:var(--mono);font-size:12.5px;line-height:1.5;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:12px;margin:0;white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto}
+.films{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.film{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:left;padding:0;cursor:pointer;display:flex;flex-direction:column}
+.film:hover{border-color:var(--accent)}
+.film img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--sunk)}
+.film .in{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px}
+.film .nm{font-weight:600;font-size:15px}
+.pill{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;border:1px solid var(--line);color:var(--muted)}
+.pill.win{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.tile{background:var(--sunk);border-radius:8px;padding:10px 12px}
+.tile b{display:block;font-family:var(--display);font-size:22px;font-variant-numeric:tabular-nums}
+.tile span{font-size:12.5px;color:var(--muted)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--surface)}
+th{cursor:pointer;color:var(--muted);font-weight:600;user-select:none}
+td.h{color:var(--ink)}
+td .lnk{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;text-align:left;font-weight:600}
+.tag{font-family:var(--mono);font-size:11.5px;border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--muted)}
+.kv{display:grid;grid-template-columns:140px minmax(0,1fr) 42px;gap:8px;align-items:center;font-size:13.5px}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--surface)}
+details summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:8px}
+.steps li{margin:8px 0;max-width:80ch}
+.note{border-left:4px solid var(--warn);padding:8px 12px;background:var(--sunk);border-radius:0 8px 8px 0;font-size:14px}
+#detail{scroll-margin-top:60px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Higgsfield winners board</h1>
+    <p>34 film pemenang Global Film Festival dan Talent Contest 2026. Metode tiap film dihitung dari aset proyek publiknya di Higgsfield: 9.758 klip video dan 21.744 gambar. Ketik kasusmu di Detektor untuk melihat campuran metode yang cocok.</p>
+  </header>
+</div>
+<nav class="tabs" aria-label="Bagian"><div class="wrap">
+  <a href="#detektor" data-v="detektor">Detektor metode</a>
+  <a href="#pemenang" data-v="pemenang">Proyek pemenang</a>
+  <a href="#pola" data-v="pola">Tabel pola</a>
+  <a href="#workflow" data-v="workflow">Workflow</a>
+</div></nav>
+
+<main class="wrap">
+<div id="loaderr" class="note hidden">Data tidak bisa dimuat. Muat ulang halaman ini.</div>
+
+<!-- DETEKTOR -->
+<section class="view" id="v-detektor">
+  <div class="grid2">
+    <div class="card stack">
+      <h2>Kasus yang mau dibuat</h2>
+      <label class="small muted" for="case">Tulis bebas: cerita, gaya, jumlah tokoh, ada dialog atau tidak, durasi.</label>
+      <textarea id="case">Film pendek 4-5 menit realistis. Dua tokoh utama, tiga lokasi, ada dialog. Satu adegan panjang di satu ruangan tanpa cut, dan beberapa shot yang komposisinya harus persis seperti storyboard.</textarea>
+      <div class="chips" id="examples" aria-label="Contoh kasus"></div>
+      <div>
+        <h3>Ciri yang terdeteksi</h3>
+        <p class="small muted">Terisi otomatis dari teks. Klik untuk menyalakan atau mematikan.</p>
+      </div>
+      <div class="chips" id="traits"></div>
+      <p class="small muted">Detektor ini memakai aturan kata kunci dan bobot yang kususun dari pola 34 pemenang. Ini bukan AI, jadi cek lagi ciri yang menyala.</p>
+    </div>
+    <div class="card stack" id="result"></div>
+  </div>
+  <div class="grid2">
+    <div class="card stack">
+      <h2>Urutan kerja untuk kasus ini</h2>
+      <ol class="steps" id="steps"></ol>
+    </div>
+    <div class="card stack">
+      <div class="row" style="justify-content:space-between"><h2>Kerangka prompt</h2><button class="btn ghost" id="copyskel">Salin</button></div>
+      <p class="small muted" id="skelnote"></p>
+      <pre id="skel"></pre>
+    </div>
+  </div>
+</section>
+
+<!-- PEMENANG -->
+<section class="view" id="v-pemenang">
+  <div class="row">
+    <div class="chips" id="filters"></div>
+  </div>
+  <div class="legend" id="legend1"></div>
+  <div class="films" id="films"></div>
+  <div class="card stack hidden" id="detail"></div>
+</section>
+
+<!-- POLA -->
+<section class="view" id="v-pola">
+  <div class="tiles" id="aggtiles"></div>
+  <div class="card stack">
+    <h2>Yang terlihat dari 34 pemenang</h2>
+    <ul class="why" id="findings"></ul>
+  </div>
+  <div class="card stack">
+    <h2>Metode per film</h2>
+    <p class="small muted">Angka adalah persen klip video di proyek itu. Satu klip bisa masuk beberapa kolom. Klik judul kolom untuk mengurutkan, klik nama film untuk membuka detailnya.</p>
+    <div class="tw"><table id="tbl"></table></div>
+  </div>
+</section>
+
+<!-- WORKFLOW -->
+<section class="view" id="v-workflow">
+  <div class="card stack">
+    <h2>Workflow film 4–7 menit, menurut data pemenang</h2>
+    <ol class="steps">
+      <li><b>Konsep sederhana dan visual.</b> Durasi tengah film pemenang 6 menit 48 detik. Juara 1 Festival adalah komedi hampir tanpa dialog dengan satu ide berulang.</li>
+      <li><b>Buat aset gambar dulu.</b> Rata-rata 69% generasi pemenang adalah gambar, bukan video. Model yang paling banyak dipakai: Seedream 5.0 Pro dan 5.5, Nano Banana Pro, Soul Cinematic, Soul Location, GPT Image.</li>
+      <li><b>Kunci identitas.</b> Pilih satu jalur: simpan tokoh, lokasi dan properti sebagai Elements dengan nama berpola seperti <span class="tag">char_gaucho</span> <span class="tag">loc_campo</span> <span class="tag">prop_jaula</span>, atau lampirkan sheet tokoh dan still lokasi sebagai gambar referensi di setiap klip (3–5 gambar per klip).</li>
+      <li><b>Susun folder per adegan.</b> Juara 1 Festival memakai folder ESC 1 sampai ESC 9 ditambah Personaje, Locacion, Oveja, props, Inserts, Sound.</li>
+      <li><b>Buat still adegan untuk shot yang komposisinya penting.</b> Still dibuat lewat edit pendek dari gambar lokasi yang sudah ada, misalnya "sedikit lebih mendung" atau "buka pintu kandang". Still itu dilampirkan sebagai gambar referensi, bukan sebagai start frame.</li>
+      <li><b>Generate video di Seedance 2.5.</b> Sekitar 94% klip video pemenang dibuat di sini. Durasi tengah 15 detik, audio menyala di 98% klip. Resolusi terbagi rata: 33% klip di 480p, 33% di 720p, 30% di 1080p, jadi pemenang banyak mencoba di resolusi rendah dulu. Prompt panjang: nilai tengah 6.250 karakter.</li>
+      <li><b>Lanjutkan adegan panjang dengan klip sebelumnya sebagai referensi video.</b> Tulis jelas bahwa klip baru menyambung dari frame terakhir. Dipakai berat oleh Are You Okay, Sweetheart? (85%), GIRLS / DEMONS (61%), Little Boy (58%), Locker (53%).</li>
+      <li><b>Perbaiki, jangan ulang semuanya.</b> Referensi video juga dipakai untuk menghapus objek, mengisi potongan yang rusak, atau menukar objek, sambil mengunci sisa klip.</li>
+      <li><b>Edit, suara, upscale di luar generator.</b> Proyek pemenang menyimpan file musik dan suara sebagai unggahan terpisah.</li>
+    </ol>
+  </div>
+  <div class="card stack">
+    <h2>Kapan memakai apa</h2>
+    <div class="tw"><table id="when"></table></div>
+  </div>
+  <div class="note">Hanya 3 dari 34 pemenang yang memakai start frame di 10% klip atau lebih, dan hanya 2 yang memakai end frame di 5% klip atau lebih. Start dan end frame adalah alat khusus untuk transisi, bukan cara utama.</div>
+</section>
+</main>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>Number(n||0).toLocaleString('id-ID');
+const M={ // method definitions
+  EL:{n:'Elements saja',c:'var(--m-el)',d:'Tokoh, lokasi dan properti disimpan sebagai Elements. Tiap klip hanya prompt + Elements.'},
+  ST:{n:'Elements + still adegan',c:'var(--m-st)',d:'Elements untuk identitas, ditambah satu still adegan sebagai gambar referensi untuk komposisi dan cahaya.'},
+  MS:{n:'Banyak still referensi',c:'var(--m-ms)',d:'Tanpa Elements. Sheet tokoh, lokasi dan still adegan dilampirkan sebagai 3–5 gambar referensi per klip.'},
+  CH:{n:'Sambung dari klip sebelumnya',c:'var(--m-ch)',d:'Klip sebelumnya menjadi referensi video. Klip baru menyambung dari frame terakhirnya.'},
+  SF:{n:'Start frame',c:'var(--m-sf)',d:'Satu gambar menjadi frame pertama yang persis.'},
+  SE:{n:'Start + end frame',c:'var(--m-se)',d:'Frame awal dan akhir ditentukan. Untuk transisi, perubahan bentuk, loop.'},
+  VE:{n:'Edit / perbaikan klip',c:'var(--m-ve)',d:'Klip yang sudah ada diperbaiki: hapus objek, isi potongan, tukar objek.'}
+};
+const TR=[ // traits: id, label, regex, weights
+ ['real','Realistis / live action',/realis|realistic|photoreal|live.?action|nyata|sinemati|cinematic/i,{EL:1,ST:1}],
+ ['anim','Animasi / bergaya',/animasi|anime|kartun|cartoon|\b3d\b|pixar|stop.?motion|clay|\b2d\b|styli[sz]ed|ilustrasi|painterly|wayang/i,{MS:3,ST:1}],
+ ['chars','Tokoh berulang',/karakter|tokoh|character|protagonis|aktor|pemeran|pemain|hero\b/i,{EL:3}],
+ ['locs','Beberapa lokasi',/lokasi|location|tempat|environment|\benvi\b|\bset\b|dunia|world/i,{EL:1,ST:1}],
+ ['dlg','Ada dialog',/dialog|ngomong|bicara|berbicara|percakapan|lip.?sync|talking|monolog|ngobrol/i,{CH:2,EL:1}],
+ ['long','Adegan panjang tanpa cut',/tanpa cut|one.?take|oner|kontinu|continuous|satu ruangan|real.?time|long take|extend|gelondongan|sambung|nyambung|panjang di satu/i,{CH:4}],
+ ['exact','Komposisi harus persis',/komposisi|framing|storyboard|still|keyframe|per frame|presisi|persis|poster/i,{ST:3,MS:2,SF:1}],
+ ['prod','Produk / objek utama',/produk|product|iklan|\bads?\b|brand|packshot|botol|sepatu|kemasan/i,{ST:2,SF:2,SE:1}],
+ ['trans','Transisi / berubah bentuk / loop',/transisi|transition|morph|\bloop|berubah|transform|time.?lapse|before.?after|reveal/i,{SE:4,SF:1}],
+ ['act','Aksi fisik rumit',/aksi|action|fight|kejar|chase|berantem|ledakan|lari|stunt|tarung|jatuh/i,{CH:1,ST:1}],
+ ['fix','Memperbaiki klip yang sudah ada',/perbaiki|\bfix|hapus|remove|ganti objek|replace|inpaint|revisi|benerin/i,{VE:5}],
+ ['pov','POV / siluet / grafis',/\bpov\b|bayangan|shadow|siluet|first.?person|sudut pandang/i,{SF:3}]
+];
+const EX=[
+ ['Film realistis dengan dialog','Film pendek 5 menit realistis, dua tokoh, banyak dialog, sebagian besar di satu ruangan tanpa cut.'],
+ ['Animasi stop motion','Film animasi stop motion 4 menit tentang benda kecil, tanpa dialog, tiap shot komposisinya harus persis.'],
+ ['Iklan produk','Iklan produk 30 detik: botol parfum, reveal dan transisi dari tangan kosong ke botol.'],
+ ['Aksi dengan tokoh tetap','Film aksi 5 menit, satu tokoh utama dan satu hewan, empat lokasi luar ruangan, adegan kejar-kejaran.'],
+ ['Perbaiki klip','Klip 10 detik sudah bagus tapi ada objek yang harus dihapus di tengah.']
+];
+let D=[], on=new Set(), manual=false, filt='Semua', sortK='rank', sortDir=1;
+
+function vec(r){const m=r.method,el=m.elements,st=m.still_ref;
+  return {EL:Math.max(0,el-Math.min(el,st)),ST:Math.min(el,st),MS:Math.max(0,st-el),CH:r.continue_pct,SF:m.start_frame,SE:m.end_frame,VE:Math.max(m.video_edit,Math.round((m.video_ref-r.continue_pct)/2))};}
+function cos(a,b){let d=0,x=0,y=0;for(const k in M){d+=(a[k]||0)*(b[k]||0);x+=(a[k]||0)**2;y+=(b[k]||0)**2}return x&&y?d/Math.sqrt(x*y):0}
+function mbar(v){const t=Object.values(v).reduce((a,b)=>a+b,0)||1;return '<div class="bar">'+Object.keys(M).map(k=>v[k]?`<span title="${M[k].n} ${Math.round(100*v[k]/t)}%" style="width:${100*v[k]/t}%;background:${M[k].c}"></span>`:'').join('')+'</div>'}
+function legend(){return Object.keys(M).map(k=>`<span><i class="dot" style="background:${M[k].c}"></i>${M[k].n}</span>`).join('')}
+
+/* ---------- detector ---------- */
+function detect(){
+  const t=$('#case').value;
+  if(!manual){on=new Set(TR.filter(x=>x[2].test(t)).map(x=>x[0]))}
+  $('#traits').innerHTML=TR.map(x=>`<button class="chip" data-t="${x[0]}" aria-pressed="${on.has(x[0])}">${x[1]}</button>`).join('');
+  const s={EL:2,ST:2,MS:1,CH:0,SF:0,SE:0,VE:0}, why={};
+  TR.forEach(x=>{if(on.has(x[0]))for(const k in x[3]){s[k]+=x[3][k];(why[k]=why[k]||[]).push(x[1].toLowerCase())}});
+  if(on.has('anim')&&!on.has('chars'))s.EL-=1;
+  if(on.has('fix')&&on.size===1){s.EL=0;s.ST=0;s.MS=0}
+  const keep=Object.keys(s).filter(k=>s[k]>=3).sort((a,b)=>s[b]-s[a]);
+  const picks=keep.length?keep:['EL','ST'];
+  const tot=picks.reduce((a,k)=>a+s[k],0);
+  const rv={};picks.forEach(k=>rv[k]=s[k]);
+  const multi=on.has('dlg')&&!on.has('long');
+  const sims=D.map(r=>[cos(rv,vec(r))+(on.has('dlg')?r.dialogue_pct/400:0),r]).sort((a,b)=>b[0]-a[0]).slice(0,3);
+  const hybrid=picks.length>1;
+  $('#result').innerHTML=`<h2>${hybrid?'Resep hybrid':'Metode'} yang disarankan</h2>
+   <div class="stack">${picks.map(k=>`<div><div class="rec"><span><i class="dot" style="background:${M[k].c}"></i><b style="text-align:left">${M[k].n}</b></span><div class="track"><i style="width:${100*s[k]/tot}%;background:${M[k].c}"></i></div><b>${Math.round(100*s[k]/tot)}%</b></div>
+     <p class="small muted">${M[k].d}${why[k]?' Dipicu oleh: '+[...new Set(why[k])].join(', ')+'.':''}</p></div>`).join('')}</div>
+   <p class="small"><b>Bentuk klip:</b> ${on.has('long')?'satu shot kontinu per klip, lalu sambung dari klip sebelumnya.':multi?'multi-shot dalam satu klip (Shot 1, Shot 2, ...) untuk adegan dialog.':'satu shot kontinu per klip, 6–15 detik.'}</p>
+   <p class="small muted">Persen adalah perkiraan porsi klip, bukan hasil ukur.</p>
+   <div><h3>Pemenang dengan pola paling mirip</h3>
+   <div class="stack" style="margin-top:8px">${sims.map(([sc,r])=>`<div><div class="row" style="justify-content:space-between"><button class="chip" data-open="${r.tid}">${esc(r.name)}</button><span class="small muted">${esc(r.award)}</span></div>${mbar(vec(r))}</div>`).join('')}</div></div>
+   <div class="legend">${legend()}</div>`;
+  // steps
+  const st=[];
+  st.push('Tulis naskah dan daftar shot. Tandai shot mana yang menyambung dan shot mana yang komposisinya harus persis.');
+  if(picks.includes('EL')||picks.includes('ST'))st.push('Buat sheet tokoh, gambar lokasi kosong dan properti, lalu simpan sebagai Elements dengan nama berpola: char_nama, loc_nama, prop_nama.');
+  if(picks.includes('MS'))st.push('Buat sheet tokoh dan gambar lokasi sebagai gambar biasa. Siapkan 3–5 gambar referensi untuk tiap klip, dan beri peran tiap gambar di prompt.');
+  if(picks.includes('ST')||picks.includes('MS'))st.push('Untuk shot yang komposisinya penting, buat still adegan lewat edit dari gambar lokasi yang sama. Lampirkan sebagai gambar referensi.');
+  if(picks.includes('SF'))st.push('Untuk shot yang frame pertamanya harus persis, pakai still itu sebagai start frame.');
+  if(picks.includes('SE'))st.push('Untuk transisi, buat frame awal dan akhir dari sumber yang sama supaya cahaya dan gaya cocok, lalu tulis gerak yang bisa tiba di frame akhir.');
+  st.push('Generate di Seedance 2.5 dengan audio menyala. Coba dulu di 480p atau 720p, lalu buat versi 1080p untuk klip yang lolos.');
+  if(picks.includes('CH'))st.push('Untuk adegan panjang, lampirkan klip yang sudah jadi sebagai referensi video dan tulis bahwa klip baru mulai dari frame terakhirnya, dengan pose, sudut dan cahaya yang sama.');
+  if(picks.includes('VE'))st.push('Untuk memperbaiki, lampirkan klip sebagai referensi video, sebutkan rentang waktu yang diubah, dan kunci sisanya.');
+  st.push('Susun, tambahkan musik dan suara, lalu upscale di luar generator.');
+  $('#steps').innerHTML=st.map(x=>`<li>${x}</li>`).join('');
+  // skeleton
+  const p=picks[0];
+  const refs=p==='MS'?`REFERENCES
+@image1 = sheet tokoh A (wajah, rambut, pakaian persis)
+@image2 = sheet tokoh B
+@image3 = lokasi kosong (tata ruang dan cahaya persis)
+@image4 = still adegan (komposisi dan cahaya shot ini)`:
+   `ACTIVE REFERENCES
+@char_a: <satu baris: siapa, apa yang dia lakukan di shot ini>
+@char_b: <satu baris>
+@loc_tempat: <lokasi, waktu, cuaca>${p==='ST'?'\nReference image: exact same location and lighting as the reference image.':''}`;
+  const cont=picks.includes('CH')?`CONTINUITY
+This clip continues directly from the last frame of the reference video: same pose, same angle, same light. No visible cut.
+
+`:'';
+  const shots=multi?`TIMELINE
+Shot 1 (0-4s): <ukuran shot, posisi kamera> — <satu aksi>
+Shot 2 (4-9s): <...> — <satu aksi>, <tokoh> says: "<dialog>"
+Shot 3 (9-15s): <...>`:`ONE SINGLE CONTINUOUS SHOT (<durasi>s)
+<aksi dari awal sampai akhir, dalam urutan waktu, dengan detail fisik: berat, kontak, inersia>`;
+  $('#skel').textContent=p==='VE'?`Use the reference video as the only source.
+Change only <rentang waktu, misalnya 2.0s–7.0s>: <apa yang diubah atau dihapus>.
+Everything outside that range stays exactly as in the source: same frames, same timing, same framing, same colour.`:
+`SCENE CONTEXT
+<apa yang terjadi, siapa di frame, jumlah tokoh persis>
+
+${refs}
+
+${cont}${shots}
+
+CAMERA
+<satu gerak kamera: handheld, slow push-in, static>
+
+LIGHTING
+<sumber cahaya yang disebut namanya, satu arah bayangan>
+
+AUDIO
+<suara tempat itu saja. No music.>
+
+POSITIVE LOCKS / CONSTRAINTS
+<yang harus tetap: wajah, pakaian, properti, jumlah orang>. No text, no watermark.`;
+  $('#skelnote').textContent='Judul bagian diambil dari prompt pemenang (SCENE CONTEXT, ACTIVE REFERENCES, CAMERA, LIGHTING, AUDIO, POSITIVE LOCKS). Isi dalam kurung siku diganti sendiri.';
+}
+
+/* ---------- winners ---------- */
+function films(){
+  const cs=['Semua','Global Film Festival','Talent Contest'];
+  $('#filters').innerHTML=cs.map(c=>`<button class="chip" data-f="${c}" aria-pressed="${c===filt}">${c}</button>`).join('');
+  $('#legend1').innerHTML=legend();
+  $('#films').innerHTML=D.filter(r=>filt==='Semua'||r.contest===filt).map(r=>`<button class="film" data-open="${r.tid}">
+    ${r.img?`<img src="${r.img}" alt="" loading="lazy">`:''}
+    <span class="in"><span class="nm">${esc(r.name)}</span>
+    <span><span class="pill ${r.rank<4?'win':''}">${esc(r.award)}</span></span>
+    <span class="small muted">${esc(r.contest)} · @${esc(r.creator)}</span>
+    ${mbar(vec(r))}
+    <span class="small muted">${fmt(r.gens)} generasi · ${fmt(r.credits)} kredit</span></span></button>`).join('');
+}
+function kv(label,v,c){return `<div class="kv"><span>${label}</span><div class="bar"><span style="width:${v}%;background:${c||'var(--accent)'}"></span></div><b style="text-align:right">${v}%</b></div>`}
+function sample(s,i){return `<details ${i===0?'open':''}><summary>${esc(s.kind||s.folder||'Klip')} <span class="tag">${esc(s.model)}</span> ${s.duration?`<span class="tag">${s.duration}s</span>`:''} ${(s.tags||[]).map(t=>`<span class="tag">${t}</span>`).join(' ')}</summary>
+  ${s.elements&&s.elements.length?`<p class="small muted">Elements: ${s.elements.map(e=>`<span class="tag">${esc(e)}</span>`).join(' ')}</p>`:''}
+  ${s.refs&&s.refs.length?`<p class="small muted">Lampiran: ${s.refs.join(', ')}</p>`:''}
+  <div class="row" style="justify-content:flex-end;margin:6px 0"><button class="btn ghost" data-copy>Salin prompt</button></div><pre>${esc(s.prompt)}</pre></details>`}
+function openFilm(tid){
+  const r=D.find(x=>x.tid===tid); if(!r)return;
+  if(location.hash!=='#pemenang'){location.hash='#pemenang'}
+  const m=r.method, mx=Math.max(...r.stack.map(s=>s[1]),1), mm=Math.floor(r.duration/60), ss=String(r.duration%60).padStart(2,'0');
+  const el=$('#detail'); el.classList.remove('hidden');
+  el.innerHTML=`<div class="row" style="justify-content:space-between;align-items:flex-start">
+     <div class="stack" style="gap:6px"><h2>${esc(r.name)}</h2><div class="row"><span class="pill ${r.rank<4?'win':''}">${esc(r.award)}</span><span class="small muted">${esc(r.contest)} · @${esc(r.creator)}${r.headline?' · '+esc(r.headline):''}</span></div></div>
+     <div class="row"><a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">Buka proyek di Higgsfield</a><button class="btn ghost" id="closedetail">Tutup</button></div></div>
+   <p style="max-width:75ch">${esc(r.desc||'')}</p>
+   ${r.jury?`<p class="small muted" style="max-width:75ch"><b>Catatan juri:</b> ${esc(r.jury)}</p>`:''}
+   <div class="tiles">
+     <div class="tile"><b>${mm}:${ss}</b><span>durasi film</span></div>
+     <div class="tile"><b>${fmt(r.gens)}</b><span>generasi</span></div>
+     <div class="tile"><b>${fmt(r.credits)}</b><span>kredit</span></div>
+     <div class="tile"><b>${fmt(r.n_video)}</b><span>klip video</span></div>
+     <div class="tile"><b>${fmt(r.n_image)}</b><span>gambar</span></div>
+     <div class="tile"><b>${r.dur_med}s</b><span>durasi klip (tengah)</span></div>
+     <div class="tile"><b>${fmt(r.prompt_med)}</b><span>karakter per prompt video</span></div>
+   </div>
+   <div class="grid2">
+     <div class="stack"><h3>Metode (persen klip video)</h3>
+       ${kv('Pakai Elements',m.elements,M.EL.c)}${kv('Gambar referensi',m.still_ref,M.ST.c)}${kv('Sambung klip',r.continue_pct,M.CH.c)}${kv('Referensi video',m.video_ref,M.VE.c)}${kv('Start frame',m.start_frame,M.SF.c)}${kv('End frame',m.end_frame,M.SE.c)}${kv('Multi-shot di prompt',m.multi_shot)}${kv('Ada dialog',r.dialogue_pct)}${kv('Audio menyala',m.audio_on)}${kv('Draft',m.draft)}
+       <p class="small muted">Gambar referensi per klip (tengah): ${r.img_per_clip}. Elements per klip (rata-rata): ${r.el_avg}. Bahasa prompt: ${r.langs.map(l=>l[0]+' '+l[1]+'%').join(', ')}.</p>
+       <p class="small muted">Kombinasi terbanyak: ${r.combos.map(c=>`<span class="tag">${esc(c[0]||'tanpa lampiran')} ${c[1]}%</span>`).join(' ')}</p></div>
+     <div class="stack"><h3>Model yang dipakai (jumlah generasi)</h3>
+       ${r.stack.map(s=>`<div class="kv"><span>${esc(s[0])}</span><div class="bar"><span style="width:${100*s[1]/mx}%;background:var(--accent)"></span></div><b style="text-align:right">${fmt(s[1])}</b></div>`).join('')}</div>
+   </div>
+   ${r.elements.length?`<div class="stack"><h3>Elements (${r.n_elements}), nama · kategori · berapa kali dipakai</h3><div class="chips">${r.elements.map(e=>`<span class="tag">${esc(e[0])} · ${esc(e[1]||'-')} · ${e[2]}</span>`).join('')}</div></div>`:''}
+   <div class="stack"><h3>Folder proyek</h3><div class="chips">${r.folders.map(f=>`<span class="tag">${esc(f[0])} · ${f[1]??''}</span>`).join('')}</div></div>
+   ${r.heads.length?`<div class="stack"><h3>Judul bagian yang berulang di prompt video</h3><div class="chips">${r.heads.map(h=>`<span class="tag">${esc(h)}</span>`).join('')}</div></div>`:''}
+   ${r.img_short_edits.length?`<div class="stack"><h3>Contoh edit gambar pendek</h3><div class="chips">${r.img_short_edits.map(h=>`<span class="tag">${esc(h)}</span>`).join('')}</div></div>`:''}
+   <div class="stack"><h3>Contoh prompt video</h3><p class="small muted">Disalin dari aset proyek. ID Element diganti dengan @nama. Prompt panjang dipotong di 3.200 karakter.</p>${r.video_samples.map(sample).join('')||'<p class="muted">Tidak ada.</p>'}</div>
+   ${r.image_samples.length?`<div class="stack"><h3>Contoh prompt gambar</h3>${r.image_samples.map((s,i)=>sample(s,i+1)).join('')}</div>`:''}`;
+  setTimeout(()=>el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),30);
+}
+
+/* ---------- patterns ---------- */
+const COLS=[['name','Film'],['award','Penghargaan'],['elements','Elements'],['still_ref','Gbr ref'],['continue_pct','Sambung'],['video_ref','Vid ref'],['start_frame','Start'],['end_frame','End'],['multi_shot','Multi-shot'],['dialogue_pct','Dialog'],['dur_med','Klip (dtk)'],['prompt_med','Prompt (kar)'],['gens','Generasi'],['credits','Kredit']];
+const val=(r,k)=>k in r?r[k]:r.method[k];
+function heat(v,c){return `style="background:color-mix(in srgb, ${c} ${Math.round(v*0.55)}%, transparent)"`}
+function table(){
+  const rows=[...D].sort((a,b)=>{const x=sortK==='rank'?D.indexOf(a):val(a,sortK),y=sortK==='rank'?D.indexOf(b):val(b,sortK);return (x>y?1:x<y?-1:0)*sortDir});
+  const hc={elements:M.EL.c,still_ref:M.ST.c,continue_pct:M.CH.c,video_ref:M.VE.c,start_frame:M.SF.c,end_frame:M.SE.c,multi_shot:'var(--accent)',dialogue_pct:'var(--accent)'};
+  $('#tbl').innerHTML='<thead><tr>'+COLS.map(c=>`<th data-k="${c[0]}">${c[1]}${sortK===c[0]?(sortDir>0?' ▲':' ▼'):''}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+COLS.map(c=>{const v=val(r,c[0]);
+    if(c[0]==='name')return `<td><button class="lnk" data-open="${r.tid}">${esc(v)}</button></td>`;
+    if(c[0]==='award')return `<td style="text-align:left">${esc(v.split(' · ')[0])}</td>`;
+    return hc[c[0]]?`<td class="h" ${heat(v,hc[c[0]])}>${v}</td>`:`<td>${fmt(v)}</td>`}).join('')+'</tr>').join('')+'</tbody>';
+}
+function patterns(){
+  const tv=D.reduce((a,r)=>a+r.n_video,0), ti=D.reduce((a,r)=>a+r.n_image,0), w=k=>Math.round(D.reduce((a,r)=>a+val(r,k)*r.n_video,0)/tv);
+  const med=k=>{const a=D.map(r=>val(r,k)).sort((x,y)=>x-y);return (a[16]+a[17])/2};
+  const cnt=f=>D.filter(f).length;
+  $('#aggtiles').innerHTML=[[fmt(tv),'klip video dianalisis'],[fmt(ti),'gambar dianalisis'],[w('still_ref')+'%','klip dengan gambar referensi'],[w('elements')+'%','klip dengan Elements'],[w('start_frame')+'%','klip dengan start frame'],[Math.round(med('dur_med'))+' dtk','durasi klip (tengah)'],[fmt(Math.round(med('gens'))),'generasi per film (tengah)'],[fmt(Math.round(med('credits'))),'kredit per film (tengah)']].map(t=>`<div class="tile"><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
+  $('#findings').innerHTML=[
+   `Gambar referensi adalah cara yang paling umum: ${cnt(r=>r.method.still_ref>=50)} dari 34 film memakainya di separuh klip atau lebih.`,
+   `Elements dipakai di separuh klip atau lebih oleh ${cnt(r=>r.method.elements>=50)} film. ${cnt(r=>r.method.elements<5)} film sama sekali tidak memakai Elements dan mengandalkan gambar referensi.`,
+   `Start frame jarang: hanya ${cnt(r=>r.method.start_frame>=10)} film memakainya di 10% klip atau lebih. End frame lebih jarang lagi (${cnt(r=>r.method.end_frame>=5)} film di 5% klip atau lebih).`,
+   `Menyambung dari klip sebelumnya lewat referensi video dipakai di 20% klip atau lebih oleh ${cnt(r=>r.continue_pct>=20)} film.`,
+   `Tidak ada satu cara yang menang. Juara 1 Festival memakai Elements di 99% klip, juara 1 Talent tidak memakai Elements sama sekali dan melampirkan sekitar 4 gambar per klip.`,
+   `Seedance 2.5 membuat sekitar 94% klip video. Sepertiga klip dibuat di 480p dan sepertiga di 720p. Audio menyala di ${w('audio_on')}% klip.`,
+   `Prompt video panjang: nilai tengah per film ${fmt(Math.round(med('prompt_med')))} karakter. Banyak tim menulis prompt dalam bahasa Mandarin atau Jepang.`,
+   `Jumlah generasi sangat beragam: dari ${fmt(Math.min(...D.map(r=>r.gens)))} sampai ${fmt(Math.max(...D.map(r=>r.gens)))} per film.`
+  ].map(x=>`<li>${x}</li>`).join('');
+  table();
+  $('#when').innerHTML='<thead><tr><th>Kebutuhan</th><th style="text-align:left">Metode</th><th style="text-align:left">Contoh pemenang</th></tr></thead><tbody>'+[
+   ['Sedikit tokoh tetap, banyak shot','Elements saja','Soulless (87%), Hold Your Horses (91%), The Elevator (89%)'],
+   ['Komposisi dan cahaya harus persis','Elements + still adegan','THE COAT (55%), Cardboard Kingdom (63%), ROAR (58%)'],
+   ['Gaya khusus atau animasi, tiap shot dirancang','Banyak still referensi, tanpa Elements','ANTHROPY (96%), Seventh (99%), Spare Change (100%)'],
+   ['Adegan panjang, satu ruangan, dialog','Sambung dari klip sebelumnya','Are You Okay, Sweetheart? (85%), Locker (53%), Little Boy (58%)'],
+   ['Frame pertama harus persis, gaya grafis','Start frame','Hands Are Funny Little Things (57%), Lullaby (27%)'],
+   ['Transisi, berubah bentuk, loop','Start + end frame','Jarang dipakai pemenang (paling tinggi 5%)'],
+   ['Klip hampir benar','Edit lewat referensi video','Fukushima, Lullaby']
+  ].map(r=>`<tr><td>${r[0]}</td><td style="text-align:left">${r[1]}</td><td style="text-align:left;white-space:normal">${r[2]}</td></tr>`).join('')+'</tbody>';
+}
+
+/* ---------- routing + events ---------- */
+function route(){const h=(location.hash||'#detektor').slice(1), v=['detektor','pemenang','pola','workflow'].includes(h)?h:'detektor';
+  $$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+  $$('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));}
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-open]'); if(o){openFilm(o.dataset.open);return}
+  const t=e.target.closest('[data-t]'); if(t){manual=true;on.has(t.dataset.t)?on.delete(t.dataset.t):on.add(t.dataset.t);detect();return}
+  const x=e.target.closest('[data-ex]'); if(x){$('#case').value=EX[+x.dataset.ex][1];manual=false;detect();return}
+  const f=e.target.closest('[data-f]'); if(f){filt=f.dataset.f;films();return}
+  const k=e.target.closest('th[data-k]'); if(k){if(sortK===k.dataset.k)sortDir*=-1;else{sortK=k.dataset.k;sortDir=['name','award'].includes(sortK)?1:-1}table();return}
+  const c=e.target.closest('[data-copy]'); if(c){copy(c.closest('details').querySelector('pre').textContent,c);return}
+  if(e.target.id==='copyskel'){copy($('#skel').textContent,e.target);return}
+  if(e.target.id==='closedetail'){$('#detail').classList.add('hidden')}
+});
+function copy(t,b){const o=b.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>b.textContent='Tersalin',()=>b.textContent='Gagal, salin manual').finally(()=>setTimeout(()=>b.textContent=o,1500))}
+$('#case').addEventListener('input',()=>{manual=false;detect()});
+$('#examples').innerHTML=EX.map((x,i)=>`<button class="chip ex" data-ex="${i}">${x[0]}</button>`).join('');
+route();
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;detect();films();patterns()}).catch(()=>{$('#loaderr').classList.remove('hidden')});
+</script>
+</body>
+</html>

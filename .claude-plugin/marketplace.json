@@ -1,0 +1,16 @@
+{
+  "name": "higgsfield-bible",
+  "owner": {
+    "name": "bayupoetrar-create"
+  },
+  "plugins": [
+    {
+      "name": "higgsfield-bible",
+      "source": "./plugins/higgsfield-bible",
+      "description": "Higgsfield AI film production bible: method detector, workflows and measured patterns from 34 contest-winning films."
+    }
+  ],
+  "metadata": {
+    "description": "Methods, prompts and workflows measured from award-winning Higgsfield AI films."
+  }
+}
