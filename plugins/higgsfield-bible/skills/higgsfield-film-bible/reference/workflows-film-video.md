@@ -1,6 +1,6 @@
 # Bab 01 — Workflow Film & Video Higgsfield
 
-Sumber: teks verbatim bawaan Higgsfield di `/home/user/higgsfield-bible/raw/workflows/`, dimuat lewat `get_preset_instructions`. Bab ini merangkum dalam bahasa Indonesia. Template prompt dan istilah teknis tetap dalam bahasa Inggris, persis seperti sumbernya. Kalau ada keraguan, file raw yang berlaku.
+Sumber: teks verbatim bawaan Higgsfield di the full bible (not included in this repo), dimuat lewat `get_preset_instructions`. Bab ini merangkum dalam bahasa Indonesia. Template prompt dan istilah teknis tetap dalam bahasa Inggris, persis seperti sumbernya. Kalau ada keraguan, file raw yang berlaku.
 
 Konvensi:
 - **Model** ditulis dengan ID persis, misalnya `seedance_2_5` atau `soul_2`.

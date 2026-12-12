@@ -1,7 +1,7 @@
 # Bab 04 — Model, Galeri & Komunitas Higgsfield
 
 > Diaudit 12 Desember 2026 lewat Higgsfield MCP, **hanya baca** (tidak ada generate, execute_preset, join kontes, atau pengeluaran kredit).
-> Data mentah: `/home/user/higgsfield-bible/raw/models/`, `raw/galleries/`, `raw/contests/`, `raw/apps/`.
+> Data mentah: the full bible (not included in this repo), `raw/galleries/`, `raw/contests/`, `raw/apps/`.
 > Prompt dikutip apa adanya dalam bahasa Inggris.
 
 ---

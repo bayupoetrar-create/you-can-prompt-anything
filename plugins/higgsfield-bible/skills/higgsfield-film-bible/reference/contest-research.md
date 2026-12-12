@@ -1,6 +1,6 @@
 # Bab 05 — Riset Komunitas & Kontes Higgsfield
 
-> Tanggal riset: 12 Desember 2026. Catatan mentah dan semua URL ada di `/home/user/higgsfield-bible/raw/research/notes.md`.
+> Tanggal riset: 12 Desember 2026. Catatan mentah dan semua URL ada di the full bible (not included in this repo).
 
 ## 0. Cara membaca bab ini (penting)
 
