@@ -21,6 +21,8 @@ Read the user's case and pick a mix. Most winners are hybrids.
 | Transition, morph, loop | **Start + end frame** (rare among winners, 5% at most) | — |
 | A clip is nearly right | **Edit through a video reference**: name the time range to change, lock the rest | Fukushima, Lullaby |
 
+Higgsfield's own studio productions (12 Originals, 169,095 clips) follow the same pattern at scale: 9 of 12 attach still references to 70% of clips or more, start and end frames stay at 0–1%, and only Below The Surface (70%) and Passport Rush (40%) rely on continuing from the previous clip.
+
 State the chosen mix and why to the user before generating, and ask for approval of assets before any video.
 
 ## 2. Working order
@@ -61,6 +63,8 @@ Winners' video prompts are long: median about 6,250 characters.
 ## 4. Reference files (read on demand)
 
 - [reference/winners-prompts.md](reference/winners-prompts.md): method table for all 34 winners and real prompt samples per film, with creator and project link. Read the entry of the closest film before writing prompts.
+- [reference/originals-prompts.md](reference/originals-prompts.md): the same measurements and real prompt samples for 12 Higgsfield Originals by Higgsfield Studio (Hell Grind, Zephyr, Kok Boru, Anerneq, Passport Rush and more). Read it for long-form or large-scale productions.
+- [data/originals-methods.json](data/originals-methods.json): the measured numbers per Originals project.
 - [data/winners-methods.json](data/winners-methods.json): the measured numbers per film (method shares, stack, Elements, clip length).
 - [reference/playbook-film.md](reference/playbook-film.md): step-by-step playbook for a 4–5 minute film (Indonesian). Its correction note at the top overrides older rules below it.
 - [reference/workflows-film-video.md](reference/workflows-film-video.md): Higgsfield's own workflows (Katana, short drama, character sheet, dubbing, SFX, enhance).

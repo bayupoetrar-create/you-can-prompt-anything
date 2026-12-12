@@ -13,6 +13,7 @@
   <img alt="34 winning films" src="https://img.shields.io/badge/films%20measured-34-16224d?style=for-the-badge">
   <img alt="9,758 video clips" src="https://img.shields.io/badge/video%20clips-9%2C758-16224d?style=for-the-badge">
   <img alt="21,744 images" src="https://img.shields.io/badge/images-21%2C744-16224d?style=for-the-badge">
+  <img alt="12 Higgsfield Originals" src="https://img.shields.io/badge/Originals-12-16224d?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -87,7 +88,26 @@ From **9,758 video clips** and **21,744 images** across the 34 winning films:
 - 🎥 **One model dominates.** Seedance 2.5 made about 94% of the video clips.
 - 💸 **Winning takes iteration.** Median film: about 650 generations and 15,200 credits for under 7 minutes of screen time.
 
-And from Higgsfield's own studio productions (**Originals**), the same picture at a much bigger scale: in 9 of the 11 projects measured so far, 70% or more of the clips carry still-image references, and start/end frames are almost never used (0–1%).
+### Higgsfield Originals: the same picture at studio scale
+
+We also measured **12 of Higgsfield Studio's own productions**: 169,095 video clips and 40,995 images, including *Hell Grind*, a 96-minute film built from 102,474 clips.
+
+| Project | Video clips | Still ref | Elements | Video ref | Start frame |
+|---|---|---|---|---|---|
+| Hell Grind | 102,474 | 44% | 59% | 1% | 0% |
+| Kok Boru (film) | 11,676 | 90% | 15% | 0% | 0% |
+| Zephyr | 10,078 | 99% | 32% | 2% | 0% |
+| Passport Rush | 9,663 | 92% | 10% | 70% | 0% |
+| Anerneq | 9,374 | 97% | 70% | 16% | 0% |
+| Adiliada | 7,572 | 91% | 12% | 1% | 1% |
+| Below The Surface | 4,579 | 98% | 0% | 88% | 0% |
+| The Trigger | 3,033 | 70% | 64% | 2% | 0% |
+
+- In 9 of the 12 projects, 70% or more of the clips carry still-image references.
+- Start and end frames are almost never used (0–1%).
+- Only two projects lean on continuing from the previous clip: *Below The Surface* (70% of clips, drafted at 480p first) and *Passport Rush* (40%).
+
+Full table and real prompt samples: [`originals-prompts.md`](plugins/higgsfield-bible/skills/higgsfield-film-bible/reference/originals-prompts.md).
 
 ---
 
@@ -98,6 +118,7 @@ And from Higgsfield's own studio productions (**Originals**), the same picture a
 | The skill and method-detection table | `plugins/higgsfield-bible/skills/higgsfield-film-bible/SKILL.md` |
 | Method table for all 34 winners + real sample prompts per film | `…/reference/winners-prompts.md` |
 | Per-film numbers (methods, models, Elements, clip lengths) | `…/data/winners-methods.json` |
+| 12 Higgsfield Originals: method table + real sample prompts | `…/reference/originals-prompts.md`, `…/data/originals-methods.json` |
 | Playbook for a 4–5 minute film, workflows, model guide, contest research | `…/reference/` |
 | Interactive dashboard with a case detector | `dashboard/` |
 | Script to download the full public data of any single project | `scripts/fetch_project.py` |
@@ -134,7 +155,8 @@ python3 scripts/fetch_project.py nue_nue listen-to-meh
 
 - [x] 34 contest winners: methods, stack and sample prompts
 - [x] Method detector skill and dashboard
-- [ ] Higgsfield Originals (Hell Grind, Cully Hill Boys, Zephyr and more) as a second data set
+- [x] 12 Higgsfield Originals (Hell Grind, Zephyr, Kok Boru and more) as a second data set
+- [ ] Cully Hill Boys (473,214 generations, the largest Original)
 - [ ] English versions of the reference notes
 
 ## Contributing

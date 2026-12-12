@@ -1,0 +1,3929 @@
+[
+ {
+  "id": "higgsfield.studio/hell-grind",
+  "name": "HELL GRIND",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "ROKO, JAXX, LULU and REIN — four street kids with nothing to lose. One day, one museum, one plan — until it all falls apart when, right in the exhibition hall, they find an artifact with no name and no history. One touch — and each receives a power they never asked for, awakening something that was never meant to wake. Now they must face the ancient evil head-on — even if the road leads straight to hell. Four children the world wrote off at birth are now its last line of defense.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/hell-grind",
+  "duration": 5760,
+  "gens": 115446,
+  "credits": 0,
+  "stack": [],
+  "n_video": 102474,
+  "n_image": 13090,
+  "method": {
+   "elements": 59,
+   "still_ref": 44,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 1,
+   "audio_ref": 0,
+   "multi_shot": 49,
+   "video_edit": 0,
+   "text_only": 2,
+   "audio_on": 100,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "elements",
+    52
+   ],
+   [
+    "still_ref",
+    38
+   ],
+   [
+    "elements+still_ref",
+    6
+   ],
+   [
+    "text_only",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "continue_pct": 1,
+  "img_per_clip": 3,
+  "dur_med": 15,
+  "dur_hist": [
+   [
+    4,
+    3614
+   ],
+   [
+    5,
+    3265
+   ],
+   [
+    6,
+    2583
+   ],
+   [
+    7,
+    3455
+   ],
+   [
+    8,
+    4277
+   ],
+   [
+    9,
+    1561
+   ],
+   [
+    10,
+    6580
+   ],
+   [
+    11,
+    1485
+   ],
+   [
+    12,
+    3761
+   ],
+   [
+    13,
+    1432
+   ],
+   [
+    14,
+    449
+   ],
+   [
+    15,
+    70012
+   ]
+  ],
+  "prompt_med": 10807,
+  "el_avg": 2.1,
+  "res": [
+   [
+    "1080p",
+    96127
+   ],
+   [
+    "720p",
+    6347
+   ]
+  ],
+  "heads": [],
+  "elements": [
+   [
+    "ROCO_COLD",
+    "character",
+    6277
+   ],
+   [
+    "REIN_LATE",
+    "character",
+    6251
+   ],
+   [
+    "JAX_LATE",
+    "character",
+    6166
+   ],
+   [
+    "crystal_sword",
+    "prop",
+    5448
+   ],
+   [
+    "ROCO",
+    "character",
+    4889
+   ],
+   [
+    "monster",
+    "character",
+    4499
+   ],
+   [
+    "jax",
+    "character",
+    4495
+   ],
+   [
+    "rein",
+    "character",
+    4458
+   ],
+   [
+    "rocoknight",
+    "character",
+    4447
+   ],
+   [
+    "Monster",
+    "character",
+    4076
+   ],
+   [
+    "Roko",
+    "character",
+    3818
+   ],
+   [
+    "museum",
+    "environment",
+    3722
+   ],
+   [
+    "museum_after",
+    "environment",
+    3642
+   ],
+   [
+    "JAX",
+    "character",
+    3587
+   ]
+  ],
+  "n_elements": 267,
+  "folders": [
+   [
+    "1. COLD OPEN",
+    1746
+   ],
+   [
+    "Cold_open_B",
+    1522
+   ],
+   [
+    "Assets",
+    8986
+   ],
+   [
+    "Asset Home Clothes",
+    116
+   ],
+   [
+    "Asset_Soroh",
+    469
+   ],
+   [
+    "Assets 15 Scene",
+    267
+   ],
+   [
+    "Assets Dead Samurai",
+    1007
+   ],
+   [
+    "assets",
+    175
+   ],
+   [
+    "Assets Final Scenes",
+    1223
+   ],
+   [
+    "Assets Flashback",
+    154
+   ],
+   [
+    "Assets For Final Battle",
+    807
+   ],
+   [
+    "Assets Pizzeria",
+    472
+   ],
+   [
+    "Assets Scene 26",
+    551
+   ],
+   [
+    "Assets Tibet Sanctum",
+    1019
+   ],
+   [
+    "Hand Scanner",
+    155
+   ],
+   [
+    "Kitchen Assets",
+    84
+   ],
+   [
+    "Opening Scene Assets",
+    384
+   ],
+   [
+    "Roko's Shield Asset",
+    312
+   ],
+   [
+    "Credits",
+    1683
+   ],
+   [
+    "End Credit Archeology",
+    74
+   ],
+   [
+    "End Credits Green",
+    97
+   ],
+   [
+    "End Credits Hell",
+    200
+   ],
+   [
+    "End Credits Red",
+    453
+   ],
+   [
+    "End Credits White",
+    373
+   ],
+   [
+    "Flashbacks",
+    3190
+   ],
+   [
+    "Flashback 1",
+    188
+   ],
+   [
+    "Flashback 2",
+    363
+   ],
+   [
+    "Flashback 3",
+    659
+   ],
+   [
+    "Flashback Orphanage",
+    383
+   ],
+   [
+    "Flashback Orphanage 2",
+    648
+   ]
+  ],
+  "n_folders": 147,
+  "vid_models": [
+   [
+    "seedance_2_0",
+    101854
+   ],
+   [
+    "cinematic_studio_video_3_5",
+    592
+   ],
+   [
+    "cinematic_studio_3_0",
+    28
+   ]
+  ],
+  "img_models": [
+   [
+    "nano_banana_2",
+    6815
+   ],
+   [
+    "soul_cinematic",
+    2337
+   ],
+   [
+    "imagegen_2_0",
+    1644
+   ],
+   [
+    "gpt_image_2",
+    1033
+   ],
+   [
+    "image_auto",
+    466
+   ]
+  ],
+  "img_ref_pct": 49,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/zephyr",
+  "name": "ZEPHYR",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "Cuties on duty!\nA squad of glamorous female heroes is saving their hometown from alien bug invasion. As they become city idols and protectors, will they be able to save their friendship, their hearts, and most importantly - their lives?",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/zephyr",
+  "duration": 5,
+  "gens": 18682,
+  "credits": 0,
+  "stack": [],
+  "n_video": 10078,
+  "n_image": 8588,
+  "method": {
+   "elements": 32,
+   "still_ref": 99,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 2,
+   "audio_ref": 9,
+   "multi_shot": 0,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 99,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "still_ref",
+    68
+   ],
+   [
+    "elements+still_ref",
+    29
+   ],
+   [
+    "elements+still_ref+video_ref",
+    2
+   ],
+   [
+    "elements",
+    1
+   ],
+   [
+    "still_ref+video_ref",
+    0
+   ]
+  ],
+  "continue_pct": 0,
+  "img_per_clip": 4,
+  "dur_med": 7,
+  "dur_hist": [
+   [
+    4,
+    437
+   ],
+   [
+    5,
+    2415
+   ],
+   [
+    6,
+    1191
+   ],
+   [
+    7,
+    1674
+   ],
+   [
+    8,
+    490
+   ],
+   [
+    9,
+    538
+   ],
+   [
+    10,
+    850
+   ],
+   [
+    11,
+    301
+   ],
+   [
+    12,
+    998
+   ],
+   [
+    13,
+    99
+   ],
+   [
+    14,
+    85
+   ],
+   [
+    15,
+    1000
+   ]
+  ],
+  "prompt_med": 376,
+  "el_avg": 0.9,
+  "res": [
+   [
+    "720p",
+    10075
+   ],
+   [
+    "pro",
+    3
+   ]
+  ],
+  "heads": [],
+  "elements": [
+   [
+    "mob",
+    "character",
+    1286
+   ],
+   [
+    "harumech",
+    "character",
+    1049
+   ],
+   [
+    "alex",
+    "character",
+    841
+   ],
+   [
+    "haruminlocation",
+    "environment",
+    822
+   ],
+   [
+    "zeromech",
+    "character",
+    489
+   ],
+   [
+    "kai",
+    "character",
+    407
+   ],
+   [
+    "naomi",
+    "character",
+    373
+   ],
+   [
+    "naomi_mech",
+    "character",
+    343
+   ],
+   [
+    "location",
+    "environment",
+    342
+   ],
+   [
+    "naomicabin",
+    "environment",
+    243
+   ],
+   [
+    "drone",
+    "prop",
+    230
+   ],
+   [
+    "citymall",
+    "environment",
+    220
+   ],
+   [
+    "reina",
+    "character",
+    199
+   ],
+   [
+    "harumin",
+    "character",
+    184
+   ]
+  ],
+  "n_elements": 51,
+  "folders": [
+   [
+    "Characters",
+    54
+   ],
+   [
+    "Iterations",
+    18673
+   ],
+   [
+    "Production",
+    275
+   ]
+  ],
+  "n_folders": 3,
+  "vid_models": [
+   [
+    "seedance_2_0",
+    10075
+   ],
+   [
+    "kling3_0_motion_control",
+    3
+   ]
+  ],
+  "img_models": [
+   [
+    "soul_cinematic",
+    5275
+   ],
+   [
+    "nano_banana_2",
+    2169
+   ],
+   [
+    "text2image_soul_v2",
+    624
+   ],
+   [
+    "nano_banana_flash",
+    368
+   ],
+   [
+    "seedream_v4_5",
+    46
+   ]
+  ],
+  "img_ref_pct": 33,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/passport-rush",
+  "name": "Passport Rush",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "Minutes from boarding, a young woman realizes her passport is across town. Ahead: a mad dash through an absurd apocalypse to make her flight.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/passport-rush",
+  "duration": 288,
+  "gens": 14608,
+  "credits": 0,
+  "stack": [],
+  "n_video": 9663,
+  "n_image": 4693,
+  "method": {
+   "elements": 10,
+   "still_ref": 92,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 70,
+   "audio_ref": 0,
+   "multi_shot": 42,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 100,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "still_ref+video_ref",
+    62
+   ],
+   [
+    "still_ref",
+    28
+   ],
+   [
+    "elements+video_ref",
+    6
+   ],
+   [
+    "elements+still_ref+video_ref",
+    2
+   ],
+   [
+    "elements",
+    1
+   ]
+  ],
+  "continue_pct": 40,
+  "img_per_clip": 5,
+  "dur_med": 7,
+  "dur_hist": [
+   [
+    4,
+    2458
+   ],
+   [
+    5,
+    1034
+   ],
+   [
+    6,
+    1321
+   ],
+   [
+    7,
+    1252
+   ],
+   [
+    8,
+    794
+   ],
+   [
+    9,
+    456
+   ],
+   [
+    10,
+    404
+   ],
+   [
+    11,
+    297
+   ],
+   [
+    12,
+    246
+   ],
+   [
+    13,
+    35
+   ],
+   [
+    14,
+    17
+   ],
+   [
+    15,
+    488
+   ],
+   [
+    16,
+    164
+   ],
+   [
+    19,
+    7
+   ],
+   [
+    20,
+    187
+   ],
+   [
+    21,
+    208
+   ],
+   [
+    22,
+    13
+   ],
+   [
+    23,
+    4
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    30,
+    254
+   ]
+  ],
+  "prompt_med": 8161,
+  "el_avg": 0.5,
+  "res": [
+   [
+    "1080p",
+    9307
+   ],
+   [
+    "720p",
+    290
+   ],
+   [
+    "4k",
+    52
+   ]
+  ],
+  "heads": [
+   "AUDIO",
+   "PHYSICS",
+   "ACTIVE REFERENCES",
+   "SCENE CONTEXT",
+   "CAMERA",
+   "LIGHTING",
+   "FORMAT MODE",
+   "OPTICS",
+   "LOCATION MAP",
+   "HARD CUT"
+  ],
+  "elements": [
+   [
+    "girl",
+    "character",
+    495
+   ],
+   [
+    "prop_taxi",
+    "prop",
+    437
+   ],
+   [
+    "driver",
+    "character",
+    413
+   ],
+   [
+    "taxi_back_side",
+    "prop",
+    362
+   ],
+   [
+    "taxi_right_side",
+    "prop",
+    356
+   ],
+   [
+    "highway",
+    "environment",
+    352
+   ],
+   [
+    "driver_v2",
+    "character",
+    265
+   ],
+   [
+    "suburb",
+    "environment",
+    261
+   ],
+   [
+    "cop1_v2",
+    "character",
+    252
+   ],
+   [
+    "taxi_final",
+    "prop",
+    235
+   ],
+   [
+    "cop2_v2_noglasses",
+    "character",
+    225
+   ],
+   [
+    "girl_v2",
+    "character",
+    204
+   ],
+   [
+    "cabin_back",
+    "prop",
+    132
+   ],
+   [
+    "truck",
+    "prop",
+    96
+   ]
+  ],
+  "n_elements": 36,
+  "folders": [
+   [
+    "Art_direction/Assets",
+    5855
+   ],
+   [
+    "1_Characters",
+    966
+   ],
+   [
+    "Brother",
+    37
+   ],
+   [
+    "Cat",
+    100
+   ],
+   [
+    "Crawd",
+    88
+   ],
+   [
+    "Girl",
+    145
+   ],
+   [
+    "Girl_test",
+    21
+   ],
+   [
+    "Ninjas",
+    252
+   ],
+   [
+    "Ninjas_test",
+    50
+   ],
+   [
+    "Police",
+    48
+   ],
+   [
+    "Priest",
+    116
+   ],
+   [
+    "Taxi Driver",
+    25
+   ],
+   [
+    "Wife_and_husband",
+    48
+   ],
+   [
+    "Сheck_in_agents",
+    36
+   ],
+   [
+    "2_Locations",
+    840
+   ],
+   [
+    "airport",
+    116
+   ],
+   [
+    "Registration",
+    120
+   ],
+   [
+    "Road_1",
+    51
+   ],
+   [
+    "Road_2",
+    212
+   ],
+   [
+    "Sky",
+    56
+   ],
+   [
+    "taxi",
+    48
+   ],
+   [
+    "3_Props",
+    2681
+   ],
+   [
+    "atom_boo",
+    12
+   ],
+   [
+    "atom_boom_2",
+    121
+   ],
+   [
+    "Flowers",
+    36
+   ],
+   [
+    "generation",
+    860
+   ],
+   [
+    "giant_balloon",
+    774
+   ],
+   [
+    "taxi",
+    149
+   ],
+   [
+    "taxi_inside",
+    100
+   ],
+   [
+    "taxi_shakh",
+    328
+   ]
+  ],
+  "n_folders": 83,
+  "vid_models": [
+   [
+    "seedance_2_5",
+    9592
+   ],
+   [
+    "seedance_2_0",
+    52
+   ],
+   [
+    "minimax_h3",
+    12
+   ],
+   [
+    "wan3_0",
+    3
+   ],
+   [
+    "minimax_h3_max",
+    2
+   ]
+  ],
+  "img_models": [
+   [
+    "text2image_soul_v2",
+    3590
+   ],
+   [
+    "seedream_v5_pro",
+    1035
+   ],
+   [
+    "nano_banana_flash",
+    20
+   ],
+   [
+    "gpt_image_2",
+    20
+   ],
+   [
+    "nano_banana_2",
+    20
+   ]
+  ],
+  "img_ref_pct": 22,
+  "uploads": [
+   [
+    "image_3d",
+    1
+   ]
+  ],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/kok-boru-film",
+  "name": "Kok Boru (film)",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "A film about Kok Boru — the horseback game at the heart of the Central Asian steppe.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/kok-boru-film",
+  "duration": 899,
+  "gens": 12052,
+  "credits": 0,
+  "stack": [],
+  "n_video": 11676,
+  "n_image": 395,
+  "method": {
+   "elements": 15,
+   "still_ref": 90,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 0,
+   "audio_ref": 0,
+   "multi_shot": 22,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 99,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "still_ref",
+    85
+   ],
+   [
+    "elements",
+    10
+   ],
+   [
+    "elements+still_ref",
+    5
+   ],
+   [
+    "elements+video_ref",
+    0
+   ],
+   [
+    "video_ref",
+    0
+   ]
+  ],
+  "continue_pct": 0,
+  "img_per_clip": 6,
+  "dur_med": 15,
+  "dur_hist": [
+   [
+    4,
+    303
+   ],
+   [
+    5,
+    419
+   ],
+   [
+    6,
+    494
+   ],
+   [
+    7,
+    479
+   ],
+   [
+    8,
+    781
+   ],
+   [
+    9,
+    93
+   ],
+   [
+    10,
+    546
+   ],
+   [
+    11,
+    311
+   ],
+   [
+    12,
+    361
+   ],
+   [
+    13,
+    174
+   ],
+   [
+    14,
+    164
+   ],
+   [
+    15,
+    7532
+   ],
+   [
+    30,
+    19
+   ]
+  ],
+  "prompt_med": 8335,
+  "el_avg": 0.7,
+  "res": [
+   [
+    "4k",
+    9825
+   ],
+   [
+    "1080p",
+    1806
+   ],
+   [
+    "720p",
+    45
+   ]
+  ],
+  "heads": [],
+  "elements": [
+   [
+    "STYLE",
+    "character",
+    1648
+   ],
+   [
+    "Aul_nigh_1",
+    "environment",
+    1357
+   ],
+   [
+    "Wolf-2",
+    "character",
+    543
+   ],
+   [
+    "Wolf",
+    "character",
+    523
+   ],
+   [
+    "woman",
+    "character",
+    470
+   ],
+   [
+    "ana-12ep",
+    "character",
+    403
+   ],
+   [
+    "Mergen",
+    "character",
+    400
+   ],
+   [
+    "Men-1",
+    "character",
+    394
+   ],
+   [
+    "men-3",
+    "character",
+    373
+   ],
+   [
+    "Офцы",
+    "character",
+    371
+   ],
+   [
+    "Men-2",
+    "character",
+    360
+   ],
+   [
+    "many",
+    "character",
+    302
+   ],
+   [
+    "Aul_night-top",
+    "environment",
+    232
+   ],
+   [
+    "Toy2",
+    "character",
+    230
+   ]
+  ],
+  "n_elements": 25,
+  "folders": [
+   [
+    "ACT 1",
+    5761
+   ],
+   [
+    "SC01",
+    1374
+   ],
+   [
+    "SC02",
+    614
+   ],
+   [
+    "SC03",
+    1067
+   ],
+   [
+    "SC04",
+    504
+   ],
+   [
+    "SC05",
+    414
+   ],
+   [
+    "SC06",
+    246
+   ],
+   [
+    "SC07",
+    138
+   ],
+   [
+    "SC08",
+    753
+   ],
+   [
+    "SC09",
+    93
+   ],
+   [
+    "ACT 2",
+    5083
+   ],
+   [
+    "SC 10",
+    857
+   ],
+   [
+    "SC 11",
+    1930
+   ],
+   [
+    "SC 12",
+    1910
+   ],
+   [
+    "SC 13",
+    386
+   ],
+   [
+    "ACT 3",
+    3064
+   ],
+   [
+    "SC 14",
+    2115
+   ],
+   [
+    "SC 15",
+    925
+   ]
+  ],
+  "n_folders": 18,
+  "vid_models": [
+   [
+    "seedance_2_0",
+    11657
+   ],
+   [
+    "seedance_2_5",
+    19
+   ]
+  ],
+  "img_models": [
+   [
+    "text2image_soul_v2",
+    152
+   ],
+   [
+    "seedream_v5_pro",
+    110
+   ],
+   [
+    "nano_banana_flash",
+    88
+   ],
+   [
+    "seedream_v4_5",
+    23
+   ],
+   [
+    "imagegen_2_0",
+    16
+   ]
+  ],
+  "img_ref_pct": 62,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/anerneq",
+  "name": "Anerneq",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "An Arctic drama about love, sacrifice and the cost of letting go. Exiled with her father, whose fading mind mistakes her for his dead wife, a young huntress leads him across the frozen wilderness of 1920s Chukotka to the sacred Whale Bone Alley. She believes her own life is the price of saving him—but the journey demands a sacrifice she never imagined.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/anerneq",
+  "duration": 1202,
+  "gens": 11961,
+  "credits": 0,
+  "stack": [],
+  "n_video": 9374,
+  "n_image": 2587,
+  "method": {
+   "elements": 70,
+   "still_ref": 97,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 16,
+   "audio_ref": 2,
+   "multi_shot": 47,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 100,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "elements+still_ref",
+    56
+   ],
+   [
+    "still_ref",
+    25
+   ],
+   [
+    "elements+still_ref+video_ref",
+    11
+   ],
+   [
+    "still_ref+video_ref",
+    4
+   ],
+   [
+    "elements",
+    2
+   ]
+  ],
+  "continue_pct": 12,
+  "img_per_clip": 5,
+  "dur_med": 20,
+  "dur_hist": [
+   [
+    4,
+    7
+   ],
+   [
+    5,
+    72
+   ],
+   [
+    6,
+    291
+   ],
+   [
+    7,
+    516
+   ],
+   [
+    8,
+    491
+   ],
+   [
+    9,
+    90
+   ],
+   [
+    10,
+    564
+   ],
+   [
+    11,
+    54
+   ],
+   [
+    12,
+    350
+   ],
+   [
+    13,
+    157
+   ],
+   [
+    14,
+    159
+   ],
+   [
+    15,
+    561
+   ],
+   [
+    16,
+    316
+   ],
+   [
+    17,
+    202
+   ],
+   [
+    18,
+    333
+   ],
+   [
+    19,
+    107
+   ],
+   [
+    20,
+    789
+   ],
+   [
+    21,
+    32
+   ],
+   [
+    22,
+    141
+   ],
+   [
+    23,
+    105
+   ],
+   [
+    24,
+    28
+   ],
+   [
+    25,
+    320
+   ],
+   [
+    26,
+    14
+   ],
+   [
+    29,
+    24
+   ],
+   [
+    30,
+    3651
+   ]
+  ],
+  "prompt_med": 7690,
+  "el_avg": 0.9,
+  "res": [
+   [
+    "1080p",
+    9036
+   ],
+   [
+    "720p",
+    338
+   ]
+  ],
+  "heads": [
+   "TAGS / CAST & ASSETS"
+  ],
+  "elements": [
+   [
+    "tyne",
+    "character",
+    6236
+   ],
+   [
+    "char_anerneq_omyryn",
+    "character",
+    401
+   ],
+   [
+    "loc_anerneq_burning_camp_ext",
+    "environment",
+    332
+   ],
+   [
+    "char_anerneq_rintyn",
+    "character",
+    314
+   ],
+   [
+    "char_anerneq_shaman_copy",
+    "character",
+    126
+   ],
+   [
+    "char_arctic_fox_v1",
+    "character",
+    109
+   ],
+   [
+    "props_buben_v2",
+    "prop",
+    104
+   ],
+   [
+    "props_bone_knife",
+    "prop",
+    101
+   ],
+   [
+    "char_anerneq_shaman",
+    "character",
+    98
+   ],
+   [
+    "char_anerneq_another_dog",
+    "character",
+    96
+   ],
+   [
+    "char_anerneq_shaman_v2",
+    "character",
+    84
+   ],
+   [
+    "char_arctic_fox_v2",
+    "character",
+    54
+   ],
+   [
+    "loc_anerneq_int_morning",
+    "environment",
+    50
+   ],
+   [
+    "loc_anerneq_camp_burning_wide_v1",
+    "environment",
+    50
+   ]
+  ],
+  "n_elements": 40,
+  "folders": [
+   [
+    "1st scene",
+    148
+   ],
+   [
+    "1st_shot",
+    101
+   ],
+   [
+    "2nd_shot",
+    15
+   ],
+   [
+    "3rd_shot",
+    32
+   ],
+   [
+    "2nd scene",
+    184
+   ],
+   [
+    "1st_shot",
+    32
+   ],
+   [
+    "2nd_shot",
+    24
+   ],
+   [
+    "3rd_shot",
+    24
+   ],
+   [
+    "4th_shot",
+    14
+   ],
+   [
+    "5th_shot",
+    66
+   ],
+   [
+    "6th_shot",
+    24
+   ],
+   [
+    "3rd scene",
+    4
+   ],
+   [
+    "4th scene",
+    458
+   ],
+   [
+    "1st_shot",
+    68
+   ],
+   [
+    "2nd_shot",
+    32
+   ],
+   [
+    "3rd_shot",
+    63
+   ],
+   [
+    "4th_shot",
+    22
+   ],
+   [
+    "5th_shot",
+    217
+   ],
+   [
+    "5th shot",
+    46
+   ],
+   [
+    "dogs",
+    31
+   ],
+   [
+    "shot to ryntin",
+    46
+   ],
+   [
+    "shot to tyne",
+    12
+   ],
+   [
+    "version_of_shaman",
+    30
+   ],
+   [
+    "6th_shot",
+    10
+   ],
+   [
+    "regen",
+    46
+   ],
+   [
+    "5th scene",
+    80
+   ],
+   [
+    "1st shot",
+    14
+   ],
+   [
+    "2nd shot",
+    36
+   ],
+   [
+    "3rd shot",
+    12
+   ],
+   [
+    "4th shot",
+    6
+   ]
+  ],
+  "n_folders": 39,
+  "vid_models": [
+   [
+    "seedance_2_5",
+    9366
+   ],
+   [
+    "cinematic_studio_video_4_0",
+    8
+   ]
+  ],
+  "img_models": [
+   [
+    "soul_cinematic",
+    864
+   ],
+   [
+    "text2image_soul_v2",
+    716
+   ],
+   [
+    "seedream_v5_pro",
+    376
+   ],
+   [
+    "nano_banana_2",
+    261
+   ],
+   [
+    "gpt_image_2",
+    252
+   ]
+  ],
+  "img_ref_pct": 20,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/adiliada",
+  "name": "Adiliada",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "A pitch-black sci-fi comedy about love, betrayal, and, above all, death. A guy named Adil accidentally stumbles into an impossible superpower: every time he dies, he's reborn in a new universe, as an alternate version of himself. Now he's doomed to hop from world to world, trying to stop the end of them all.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/adiliada",
+  "duration": 376,
+  "gens": 11023,
+  "credits": 0,
+  "stack": [],
+  "n_video": 7572,
+  "n_image": 3471,
+  "method": {
+   "elements": 12,
+   "still_ref": 91,
+   "start_frame": 1,
+   "end_frame": 0,
+   "video_ref": 1,
+   "audio_ref": 0,
+   "multi_shot": 70,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 100,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "still_ref",
+    85
+   ],
+   [
+    "elements",
+    8
+   ],
+   [
+    "elements+still_ref",
+    4
+   ],
+   [
+    "still_ref+video_ref",
+    1
+   ],
+   [
+    "still_ref+start_frame",
+    1
+   ]
+  ],
+  "continue_pct": 1,
+  "img_per_clip": 4,
+  "dur_med": 12,
+  "dur_hist": [
+   [
+    4,
+    470
+   ],
+   [
+    5,
+    468
+   ],
+   [
+    6,
+    937
+   ],
+   [
+    7,
+    136
+   ],
+   [
+    8,
+    629
+   ],
+   [
+    9,
+    46
+   ],
+   [
+    10,
+    837
+   ],
+   [
+    11,
+    15
+   ],
+   [
+    12,
+    975
+   ],
+   [
+    13,
+    12
+   ],
+   [
+    14,
+    88
+   ],
+   [
+    15,
+    2959
+   ]
+  ],
+  "prompt_med": 11419,
+  "el_avg": 0.3,
+  "res": [
+   [
+    "4k",
+    4187
+   ],
+   [
+    "1080p",
+    2493
+   ],
+   [
+    "720p",
+    798
+   ]
+  ],
+  "heads": [
+   "ACTIVE REFERENCES",
+   "SCENE CONTEXT",
+   "PHYSICS",
+   "LIGHTING",
+   "FORMAT MODE",
+   "AUDIO",
+   "OPTICS",
+   "CAMERA",
+   "ACTION TIMING",
+   "LOCATION MAP"
+  ],
+  "elements": [
+   [
+    "Black_glory",
+    "environment",
+    343
+   ],
+   [
+    "pirat",
+    "character",
+    343
+   ],
+   [
+    "Cosmopirat_Adil",
+    "character",
+    323
+   ],
+   [
+    "Cosmos_mars",
+    "environment",
+    317
+   ],
+   [
+    "Monster_bird",
+    "character",
+    127
+   ],
+   [
+    "Hunter_Adil",
+    "character",
+    126
+   ],
+   [
+    "HERO",
+    "character",
+    107
+   ],
+   [
+    "Spartan_hero",
+    "character",
+    86
+   ],
+   [
+    "Sparta_gold_A",
+    "environment",
+    86
+   ],
+   [
+    "DNK",
+    "prop",
+    63
+   ],
+   [
+    "LOC_TOWNHOUSE",
+    "environment",
+    59
+   ],
+   [
+    "RAVEN",
+    "character",
+    59
+   ],
+   [
+    "ADIL",
+    "character",
+    56
+   ],
+   [
+    "ADIL_NOSWORD",
+    "character",
+    52
+   ]
+  ],
+  "n_elements": 31,
+  "folders": [
+   [
+    "1. COLD OPEN: \"The Crow Hunt\"",
+    1451
+   ],
+   [
+    "1.1 Window Takeoff",
+    189
+   ],
+   [
+    "Generations",
+    111
+   ],
+   [
+    "1.2 Kick to the Head",
+    91
+   ],
+   [
+    "Generations",
+    91
+   ],
+   [
+    "1.3 Girl Behind the Screen",
+    38
+   ],
+   [
+    "Generations",
+    38
+   ],
+   [
+    "1.4 Cloth in the Face",
+    40
+   ],
+   [
+    "Generations",
+    40
+   ],
+   [
+    "1.5 POV",
+    51
+   ],
+   [
+    "Generations",
+    51
+   ],
+   [
+    "1.6 Rooftop Walk",
+    39
+   ],
+   [
+    "Generations",
+    39
+   ],
+   [
+    "1.7 Drawing the Sword",
+    48
+   ],
+   [
+    "Generations",
+    48
+   ],
+   [
+    "1.8 Rooftop Jump",
+    94
+   ],
+   [
+    "Generations",
+    94
+   ],
+   [
+    "1.9 Impaled on the Fence",
+    22
+   ],
+   [
+    "Generations",
+    22
+   ],
+   [
+    "1.10 \"Again\"",
+    44
+   ],
+   [
+    "Generations",
+    44
+   ],
+   [
+    "ASSETS",
+    595
+   ],
+   [
+    "Adil Hunter",
+    506
+   ],
+   [
+    "Chain",
+    8
+   ],
+   [
+    "Crow",
+    8
+   ],
+   [
+    "Girl",
+    5
+   ],
+   [
+    "Image editor",
+    68
+   ],
+   [
+    "LOCATIONS",
+    200
+   ],
+   [
+    "Cathedral",
+    20
+   ],
+   [
+    "City",
+    48
+   ]
+  ],
+  "n_folders": 224,
+  "vid_models": [
+   [
+    "seedance_2_0",
+    7569
+   ],
+   [
+    "minimax_h3",
+    3
+   ]
+  ],
+  "img_models": [
+   [
+    "nano_banana_2",
+    1317
+   ],
+   [
+    "soul_cinematic",
+    766
+   ],
+   [
+    "gpt_image_2",
+    359
+   ],
+   [
+    "cinematic_studio_soul_location",
+    332
+   ],
+   [
+    "soul_cinema_studio",
+    304
+   ]
+  ],
+  "img_ref_pct": 49,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/below-the-surface",
+  "name": "Below The Surface",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "A weary pilot in a weathered mech verifies the survey site and begins a quiet, methodical core drill in a dark cavern.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/below-the-surface",
+  "duration": 640,
+  "gens": 5710,
+  "credits": 416290,
+  "stack": [
+   [
+    "Seedance 2.5",
+    4553
+   ],
+   [
+    "Higgsfield Soul V2",
+    1131
+   ],
+   [
+    "Cinematic Video Editor",
+    25
+   ],
+   [
+    "Cinema Studio 4.0",
+    1
+   ]
+  ],
+  "n_video": 4579,
+  "n_image": 1131,
+  "method": {
+   "elements": 0,
+   "still_ref": 98,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 88,
+   "audio_ref": 19,
+   "multi_shot": 83,
+   "video_edit": 1,
+   "text_only": 0,
+   "audio_on": 99,
+   "draft": 76
+  },
+  "combos": [
+   [
+    "still_ref+video_ref",
+    86
+   ],
+   [
+    "still_ref",
+    12
+   ],
+   [
+    "video_ref",
+    2
+   ],
+   [
+    "video_ref+video_edit",
+    0
+   ],
+   [
+    "start_frame+video_ref+video_edit",
+    0
+   ]
+  ],
+  "continue_pct": 70,
+  "img_per_clip": 4,
+  "dur_med": 15,
+  "dur_hist": [
+   [
+    4,
+    281
+   ],
+   [
+    5,
+    198
+   ],
+   [
+    6,
+    38
+   ],
+   [
+    7,
+    204
+   ],
+   [
+    8,
+    208
+   ],
+   [
+    9,
+    220
+   ],
+   [
+    10,
+    449
+   ],
+   [
+    11,
+    157
+   ],
+   [
+    12,
+    186
+   ],
+   [
+    13,
+    111
+   ],
+   [
+    14,
+    152
+   ],
+   [
+    15,
+    313
+   ],
+   [
+    16,
+    100
+   ],
+   [
+    17,
+    41
+   ],
+   [
+    18,
+    69
+   ],
+   [
+    19,
+    28
+   ],
+   [
+    20,
+    237
+   ],
+   [
+    21,
+    114
+   ],
+   [
+    22,
+    139
+   ],
+   [
+    23,
+    143
+   ],
+   [
+    24,
+    56
+   ],
+   [
+    25,
+    397
+   ],
+   [
+    26,
+    38
+   ],
+   [
+    27,
+    10
+   ],
+   [
+    28,
+    9
+   ],
+   [
+    29,
+    10
+   ],
+   [
+    30,
+    658
+   ]
+  ],
+  "prompt_med": 15797,
+  "el_avg": 0.0,
+  "res": [
+   [
+    "480p",
+    3527
+   ],
+   [
+    "1080p",
+    1028
+   ],
+   [
+    "None",
+    13
+   ]
+  ],
+  "heads": [
+   "ACTIVE REFERENCES",
+   "LOCATION MAP",
+   "SCENE CONTEXT",
+   "AUDIO",
+   "PHYSICS",
+   "STYLE",
+   "QUALITY",
+   "CONSTRAINTS",
+   "POSITIVE CONSTRAINTS",
+   "LIGHTING LOCK"
+  ],
+  "elements": [],
+  "n_elements": 0,
+  "folders": [
+   [
+    "0_PRE_PRODUCTION",
+    1383
+   ],
+   [
+    "full content",
+    1279
+   ],
+   [
+    "Test_Animation",
+    84
+   ],
+   [
+    "Mecha",
+    72
+   ],
+   [
+    "Style",
+    12
+   ],
+   [
+    "1_PRODUCTION",
+    4330
+   ],
+   [
+    "EP1",
+    312
+   ],
+   [
+    "EP2",
+    362
+   ],
+   [
+    "re-gen",
+    101
+   ],
+   [
+    "EP3",
+    1632
+   ],
+   [
+    "7",
+    169
+   ],
+   [
+    "8",
+    28
+   ],
+   [
+    "9",
+    130
+   ],
+   [
+    "re-gen",
+    852
+   ],
+   [
+    "test",
+    84
+   ],
+   [
+    "EP4",
+    928
+   ],
+   [
+    "10",
+    149
+   ],
+   [
+    "10-11",
+    53
+   ],
+   [
+    "12",
+    125
+   ],
+   [
+    "12 re-gen",
+    182
+   ],
+   [
+    "re-gen",
+    187
+   ],
+   [
+    "re-gen",
+    232
+   ],
+   [
+    "EP5",
+    252
+   ],
+   [
+    "13-1",
+    83
+   ],
+   [
+    "13-2",
+    20
+   ],
+   [
+    "14-15",
+    58
+   ],
+   [
+    "15-16",
+    65
+   ],
+   [
+    "17",
+    20
+   ],
+   [
+    "EP6",
+    401
+   ],
+   [
+    "18",
+    123
+   ]
+  ],
+  "n_folders": 38,
+  "vid_models": [
+   [
+    "seedance_2_5",
+    4553
+   ],
+   [
+    "cinematic_video_editor",
+    25
+   ],
+   [
+    "cinematic_studio_video_4_0",
+    1
+   ]
+  ],
+  "img_models": [
+   [
+    "text2image_soul_v2",
+    1131
+   ]
+  ],
+  "img_ref_pct": 0,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/trigger",
+  "name": "The Trigger",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "An ageing hitman takes his orders in a diner, printed under the price of coffee and apple pie. When the new order names the soldier who once dragged him off a roof in Afghanistan, he has to decide which of his two lives he is still living in.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/trigger",
+  "duration": 516,
+  "gens": 5429,
+  "credits": 0,
+  "stack": [],
+  "n_video": 3033,
+  "n_image": 2396,
+  "method": {
+   "elements": 64,
+   "still_ref": 70,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 2,
+   "audio_ref": 0,
+   "multi_shot": 24,
+   "video_edit": 0,
+   "text_only": 4,
+   "audio_on": 100,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "elements+still_ref",
+    42
+   ],
+   [
+    "still_ref",
+    28
+   ],
+   [
+    "elements",
+    21
+   ],
+   [
+    "text_only",
+    4
+   ],
+   [
+    "",
+    3
+   ]
+  ],
+  "continue_pct": 1,
+  "img_per_clip": 1,
+  "dur_med": 22,
+  "dur_hist": [
+   [
+    4,
+    89
+   ],
+   [
+    5,
+    84
+   ],
+   [
+    6,
+    66
+   ],
+   [
+    7,
+    120
+   ],
+   [
+    8,
+    77
+   ],
+   [
+    9,
+    12
+   ],
+   [
+    10,
+    285
+   ],
+   [
+    11,
+    42
+   ],
+   [
+    12,
+    145
+   ],
+   [
+    13,
+    24
+   ],
+   [
+    15,
+    143
+   ],
+   [
+    16,
+    26
+   ],
+   [
+    17,
+    45
+   ],
+   [
+    18,
+    51
+   ],
+   [
+    19,
+    51
+   ],
+   [
+    20,
+    137
+   ],
+   [
+    21,
+    66
+   ],
+   [
+    22,
+    92
+   ],
+   [
+    23,
+    211
+   ],
+   [
+    24,
+    41
+   ],
+   [
+    25,
+    77
+   ],
+   [
+    26,
+    15
+   ],
+   [
+    27,
+    7
+   ],
+   [
+    28,
+    12
+   ],
+   [
+    30,
+    1114
+   ]
+  ],
+  "prompt_med": 6595,
+  "el_avg": 2.1,
+  "res": [
+   [
+    "1080p",
+    1839
+   ],
+   [
+    "720p",
+    1052
+   ],
+   [
+    "4k",
+    141
+   ]
+  ],
+  "heads": [],
+  "elements": [
+   [
+    "char_SN_Jack",
+    "character",
+    821
+   ],
+   [
+    "prop_SN_rifle",
+    "prop",
+    730
+   ],
+   [
+    "loc_SN_THouse_win",
+    "environment",
+    539
+   ],
+   [
+    "char_SN_girl",
+    "character",
+    513
+   ],
+   [
+    "char_SN_Terrencearmy",
+    "character",
+    479
+   ],
+   [
+    "char_SN_Terrence",
+    "character",
+    400
+   ],
+   [
+    "prop_SN_scope",
+    "prop",
+    394
+   ],
+   [
+    "loc_SN_nest_win",
+    "environment",
+    310
+   ],
+   [
+    "loc_SN_cornerhouse_after",
+    "environment",
+    253
+   ],
+   [
+    "char_SN_Jackarmy",
+    "character",
+    246
+   ],
+   [
+    "char_SN_JACKBlood",
+    "character",
+    241
+   ],
+   [
+    "loc_SN_nest_ext",
+    "environment",
+    202
+   ],
+   [
+    "prop_SN_rpg",
+    "prop",
+    201
+   ],
+   [
+    "char_SN_teenager",
+    "character",
+    197
+   ]
+  ],
+  "n_elements": 34,
+  "folders": [
+   [
+    "ASSETS",
+    2495
+   ],
+   [
+    "Characters",
+    941
+   ],
+   [
+    "DAUGHTER",
+    83
+   ],
+   [
+    "JACK",
+    332
+   ],
+   [
+    "TEENAGER",
+    64
+   ],
+   [
+    "TERRENCE",
+    265
+   ],
+   [
+    "Costume",
+    226
+   ],
+   [
+    "Locations",
+    987
+   ],
+   [
+    "AFGHANISTAN",
+    191
+   ],
+   [
+    "AMERICAN BASE",
+    13
+   ],
+   [
+    "CONSTRUCTION",
+    40
+   ],
+   [
+    "SNIPER NEST",
+    32
+   ],
+   [
+    "TERRENCE'S HOUSE",
+    319
+   ],
+   [
+    "Props",
+    341
+   ],
+   [
+    "SCENE 01 - KILLER'S WORK",
+    443
+   ],
+   [
+    "GUEST CHECK",
+    52
+   ],
+   [
+    "SCENE 02 - CAR ARRIVES",
+    32
+   ],
+   [
+    "SCENE 03 - SNIPER WATCHING",
+    818
+   ],
+   [
+    "SCENE 04 - SNIPER'S REACTION",
+    291
+   ],
+   [
+    "SCENE 05 - CREDITS",
+    341
+   ],
+   [
+    "SCENE 06 - WAR FLASHBACK",
+    879
+   ],
+   [
+    "AFGHAN BOY",
+    105
+   ],
+   [
+    "AMERICAN BASE",
+    12
+   ],
+   [
+    "APACHE",
+    25
+   ],
+   [
+    "CORNER HOUSE",
+    95
+   ]
+  ],
+  "n_folders": 25,
+  "vid_models": [
+   [
+    "seedance_2_5",
+    2831
+   ],
+   [
+    "seedance_2_0",
+    192
+   ],
+   [
+    "kling3_0",
+    5
+   ],
+   [
+    "cinematic_studio_3_0",
+    4
+   ],
+   [
+    "cinematic_video_editor",
+    1
+   ]
+  ],
+  "img_models": [
+   [
+    "soul_cinematic",
+    1199
+   ],
+   [
+    "seedream_v5_pro",
+    1016
+   ],
+   [
+    "text2image_soul_v2",
+    123
+   ],
+   [
+    "soul_cinema_studio",
+    32
+   ],
+   [
+    "gpt_image_2",
+    12
+   ]
+  ],
+  "img_ref_pct": 33,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/zephyr-special",
+  "name": "ZEPHYR: Special",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "With a Zephyr member in dire straits, survival looked impossible - until a mysterious guest character intervened. Her mastery of mech combat surpassed the expectations of even the most elite fighters in the squad.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/zephyr-special",
+  "duration": 308,
+  "gens": 4837,
+  "credits": 0,
+  "stack": [],
+  "n_video": 3647,
+  "n_image": 1200,
+  "method": {
+   "elements": 28,
+   "still_ref": 83,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 1,
+   "audio_ref": 33,
+   "multi_shot": 43,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 99,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "still_ref",
+    71
+   ],
+   [
+    "elements",
+    17
+   ],
+   [
+    "elements+still_ref",
+    11
+   ],
+   [
+    "still_ref+video_ref",
+    1
+   ]
+  ],
+  "continue_pct": 0,
+  "img_per_clip": 4,
+  "dur_med": 10,
+  "dur_hist": [
+   [
+    4,
+    328
+   ],
+   [
+    5,
+    192
+   ],
+   [
+    6,
+    48
+   ],
+   [
+    7,
+    597
+   ],
+   [
+    8,
+    536
+   ],
+   [
+    9,
+    17
+   ],
+   [
+    10,
+    399
+   ],
+   [
+    11,
+    31
+   ],
+   [
+    12,
+    264
+   ],
+   [
+    13,
+    164
+   ],
+   [
+    14,
+    437
+   ],
+   [
+    15,
+    634
+   ]
+  ],
+  "prompt_med": 5131,
+  "el_avg": 1.2,
+  "res": [
+   [
+    "4k",
+    2160
+   ],
+   [
+    "1080p",
+    1397
+   ],
+   [
+    "720p",
+    90
+   ]
+  ],
+  "heads": [
+   "ASSETS",
+   "LOCATION MAP",
+   "OPTICS",
+   "CAMERA",
+   "ACTION TIMING",
+   "GLOBAL STYLE",
+   "FORMAT MODE",
+   "LOCKS"
+  ],
+  "elements": [
+   [
+    "Zero_home",
+    "character",
+    590
+   ],
+   [
+    "Home",
+    "environment",
+    566
+   ],
+   [
+    "Haru_home",
+    "character",
+    385
+   ],
+   [
+    "Jasmin_home",
+    "character",
+    363
+   ],
+   [
+    "Glass",
+    "prop",
+    349
+   ],
+   [
+    "Mira_home",
+    "character",
+    331
+   ],
+   [
+    "Reina_home",
+    "character",
+    331
+   ],
+   [
+    "zero_mecha",
+    "prop",
+    149
+   ],
+   [
+    "Sheet_zero",
+    "character",
+    130
+   ],
+   [
+    "location_scene_1",
+    "environment",
+    129
+   ],
+   [
+    "Sheet_naomi",
+    "character",
+    124
+   ],
+   [
+    "flower_loc",
+    "environment",
+    120
+   ],
+   [
+    "zero_inside",
+    "character",
+    106
+   ],
+   [
+    "Sheet_reina",
+    "character",
+    95
+   ]
+  ],
+  "n_elements": 34,
+  "folders": [
+   [
+    "regenerations",
+    90
+   ]
+  ],
+  "n_folders": 1,
+  "vid_models": [
+   [
+    "seedance_2_0",
+    3553
+   ],
+   [
+    "seedance_2_5",
+    90
+   ],
+   [
+    "cinematic_studio_video_3_5",
+    4
+   ]
+  ],
+  "img_models": [
+   [
+    "soul_cinematic",
+    554
+   ],
+   [
+    "nano_banana_2",
+    354
+   ],
+   [
+    "gpt_image_2",
+    251
+   ],
+   [
+    "text2image_soul_v2",
+    41
+   ]
+  ],
+  "img_ref_pct": 46,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/if-you-stop-loving-me-ill-die",
+  "name": "If you stop loving me, I'll die — I don't like dying, but for our love I'm ready to go that far",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "If You Stop Loving Me I'll Die...: A deadpan silent animated comedy about love, blackmail and, above all, death. Tolik has exactly one talent: dying. Any refusal, however small, kills him on the spot — and he revives the moment he gets his way. His wife has been resurrecting him for years, until one morning she packs a suitcase and walks out. Now it's just him, a dripping tap nobody's going to fix, and a neighbour knocking at the door.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/if-you-stop-loving-me-ill-die",
+  "duration": 282,
+  "gens": 4202,
+  "credits": 0,
+  "stack": [],
+  "n_video": 2771,
+  "n_image": 1432,
+  "method": {
+   "elements": 85,
+   "still_ref": 52,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 2,
+   "audio_ref": 0,
+   "multi_shot": 2,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 96,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "elements",
+    47
+   ],
+   [
+    "elements+still_ref",
+    37
+   ],
+   [
+    "still_ref",
+    14
+   ],
+   [
+    "video_ref",
+    1
+   ],
+   [
+    "elements+still_ref+video_ref",
+    0
+   ]
+  ],
+  "continue_pct": 2,
+  "img_per_clip": 1,
+  "dur_med": 10,
+  "dur_hist": [
+   [
+    4,
+    128
+   ],
+   [
+    5,
+    185
+   ],
+   [
+    6,
+    398
+   ],
+   [
+    7,
+    42
+   ],
+   [
+    8,
+    407
+   ],
+   [
+    9,
+    84
+   ],
+   [
+    10,
+    515
+   ],
+   [
+    11,
+    32
+   ],
+   [
+    12,
+    156
+   ],
+   [
+    13,
+    21
+   ],
+   [
+    14,
+    4
+   ],
+   [
+    15,
+    753
+   ],
+   [
+    18,
+    8
+   ],
+   [
+    20,
+    5
+   ],
+   [
+    26,
+    14
+   ],
+   [
+    30,
+    19
+   ]
+  ],
+  "prompt_med": 6010,
+  "el_avg": 2.6,
+  "res": [
+   [
+    "4k",
+    2319
+   ],
+   [
+    "1080p",
+    333
+   ],
+   [
+    "2K",
+    103
+   ]
+  ],
+  "heads": [
+   "TIMING",
+   "MOTION LANGUAGE",
+   "RIGID PARTS",
+   "STILL",
+   "VISUAL STYLE",
+   "STYLE",
+   "AUDIO",
+   "ACTIVE REFERENCES",
+   "LIGHTING",
+   "POSITIVE LOCKS"
+  ],
+  "elements": [
+   [
+    "ch-kran-muzhik-dead",
+    "character",
+    1363
+   ],
+   [
+    "ch-kran-zhena-base",
+    "character",
+    1348
+   ],
+   [
+    "ch-kran-muzhik-alive",
+    "character",
+    1015
+   ],
+   [
+    "ref-kran-lineup",
+    "character",
+    741
+   ],
+   [
+    "ch-kran-muzhik-emotions",
+    "character",
+    519
+   ],
+   [
+    "bg-kran-kitchen-master",
+    "environment",
+    394
+   ],
+   [
+    "ch-kran-sosedka-base",
+    "character",
+    356
+   ],
+   [
+    "prop-kran-eggs",
+    "prop",
+    353
+   ],
+   [
+    "bg-kran-kitchen-wide",
+    "environment",
+    351
+   ],
+   [
+    "bg-kran-kitchen-fridge",
+    "environment",
+    300
+   ],
+   [
+    "bg-kran-sink-front",
+    "environment",
+    240
+   ],
+   [
+    "bg-kran-hallway-front",
+    "environment",
+    144
+   ],
+   [
+    "bg-kran-tablecloth",
+    "character",
+    124
+   ],
+   [
+    "prop-kran-suitcase",
+    "prop",
+    100
+   ]
+  ],
+  "n_elements": 36,
+  "folders": [
+   [
+    "Development",
+    1627
+   ],
+   [
+    "Animation_test",
+    212
+   ],
+   [
+    "Characters_test",
+    289
+   ],
+   [
+    "Dead Man",
+    16
+   ],
+   [
+    "Man",
+    159
+   ],
+   [
+    "Neighbour",
+    56
+   ],
+   [
+    "Woman",
+    58
+   ],
+   [
+    "Locations_test",
+    680
+   ],
+   [
+    "4th wall",
+    78
+   ],
+   [
+    "apartment_test",
+    261
+   ],
+   [
+    "coridoor",
+    112
+   ],
+   [
+    "House_test",
+    48
+   ],
+   [
+    "interier_kitchen",
+    181
+   ],
+   [
+    "Props",
+    132
+   ],
+   [
+    "Scenes_Test",
+    226
+   ],
+   [
+    "Stills_test",
+    88
+   ],
+   [
+    "PT-1",
+    1842
+   ],
+   [
+    "sc0 - title",
+    24
+   ],
+   [
+    "sc1",
+    909
+   ],
+   [
+    "1-1",
+    80
+   ],
+   [
+    "1-2",
+    143
+   ],
+   [
+    "1-3",
+    83
+   ],
+   [
+    "1-4",
+    72
+   ],
+   [
+    "1-5",
+    52
+   ],
+   [
+    "1-6",
+    116
+   ],
+   [
+    "1-7",
+    8
+   ],
+   [
+    "1-8",
+    164
+   ],
+   [
+    "1-8 a|b|c",
+    16
+   ],
+   [
+    "1-9",
+    98
+   ],
+   [
+    "1-10",
+    23
+   ]
+  ],
+  "n_folders": 56,
+  "vid_models": [
+   [
+    "seedance_2_0",
+    2582
+   ],
+   [
+    "minimax_h3",
+    103
+   ],
+   [
+    "seedance_2_5",
+    86
+   ]
+  ],
+  "img_models": [
+   [
+    "seedream_v5_pro",
+    597
+   ],
+   [
+    "nano_banana_2",
+    517
+   ],
+   [
+    "text2image_soul_v2",
+    212
+   ],
+   [
+    "gpt_image_2",
+    52
+   ],
+   [
+    "qwen_camera_control",
+    14
+   ]
+  ],
+  "img_ref_pct": 81,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/red-flag",
+  "name": "Red Flag",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": "A pitch-black Hong Kong neo-noir about romance, betrayal and, above all, self-defense. A woman is home alone, still deciding whether her new boyfriend is worth keeping, when a burglar breaks into her flat after midnight: the \"burglar\" turns out to be the boyfriend, Li, letting himself in with a surprise bouquet - the reddest flag of all. What Li doesn't know is that she's a quiet martial-arts champion... and she's just made up her mind.",
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/red-flag",
+  "duration": 136,
+  "gens": 3524,
+  "credits": 0,
+  "stack": [],
+  "n_video": 1564,
+  "n_image": 1960,
+  "method": {
+   "elements": 96,
+   "still_ref": 59,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 0,
+   "audio_ref": 0,
+   "multi_shot": 6,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 100,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "elements+still_ref",
+    55
+   ],
+   [
+    "elements",
+    41
+   ],
+   [
+    "still_ref",
+    4
+   ],
+   [
+    "text_only",
+    0
+   ]
+  ],
+  "continue_pct": 0,
+  "img_per_clip": 2,
+  "dur_med": 7,
+  "dur_hist": [
+   [
+    4,
+    294
+   ],
+   [
+    5,
+    188
+   ],
+   [
+    6,
+    176
+   ],
+   [
+    7,
+    240
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    10,
+    272
+   ],
+   [
+    12,
+    32
+   ],
+   [
+    13,
+    28
+   ],
+   [
+    15,
+    170
+   ],
+   [
+    20,
+    32
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    28,
+    57
+   ],
+   [
+    29,
+    4
+   ],
+   [
+    30,
+    2
+   ]
+  ],
+  "prompt_med": 2418,
+  "el_avg": 3.7,
+  "res": [
+   [
+    "720p",
+    1171
+   ],
+   [
+    "1080p",
+    389
+   ],
+   [
+    "4k",
+    4
+   ]
+  ],
+  "heads": [],
+  "elements": [
+   [
+    "char_woman_1v",
+    "character",
+    474
+   ],
+   [
+    "char_RF_Lee_wet",
+    "character",
+    443
+   ],
+   [
+    "loc_RF_entrance_main",
+    "environment",
+    425
+   ],
+   [
+    "loc_RF_outside_view",
+    "environment",
+    328
+   ],
+   [
+    "loc_RF_kitchen_open",
+    "environment",
+    285
+   ],
+   [
+    "bag_red_peony",
+    "prop",
+    269
+   ],
+   [
+    "char_RF_actor_ver.2",
+    "character",
+    246
+   ],
+   [
+    "char_RF_woman_ver.1",
+    "character",
+    234
+   ],
+   [
+    "loc_RF_corrifor_ver.2",
+    "environment",
+    228
+   ],
+   [
+    "char_granny_ver1",
+    "character",
+    226
+   ],
+   [
+    "char_RF_LEE_WET_v4",
+    "character",
+    180
+   ],
+   [
+    "broken_flower_RF_ver.1",
+    "prop",
+    178
+   ],
+   [
+    "locker_RF_ver.1",
+    "prop",
+    178
+   ],
+   [
+    "key_tiger",
+    "prop",
+    158
+   ]
+  ],
+  "n_elements": 54,
+  "folders": [
+   [
+    "1 scene",
+    386
+   ],
+   [
+    "2 scene",
+    283
+   ],
+   [
+    "3 scene",
+    252
+   ],
+   [
+    "assets",
+    214
+   ],
+   [
+    "test",
+    59
+   ]
+  ],
+  "n_folders": 5,
+  "vid_models": [
+   [
+    "seedance_2_5",
+    1194
+   ],
+   [
+    "seedance_2_0",
+    358
+   ],
+   [
+    "cinematic_studio_video_3_5",
+    12
+   ]
+  ],
+  "img_models": [
+   [
+    "soul_cinematic",
+    674
+   ],
+   [
+    "seedream_v5_pro",
+    585
+   ],
+   [
+    "nano_banana_2",
+    405
+   ],
+   [
+    "soul_cinema_studio",
+    80
+   ],
+   [
+    "cinematic_studio_3_0_image_edit",
+    72
+   ]
+  ],
+  "img_ref_pct": 55,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ },
+ {
+  "id": "higgsfield.studio/kok-boru",
+  "name": "Kok Boru (trailer)",
+  "creator": "higgsfield.studio",
+  "headline": "Higgsfield Studio",
+  "team": [],
+  "contest": "Higgsfield Originals",
+  "award": "Higgsfield Original",
+  "rank": 20,
+  "jury": "",
+  "desc": null,
+  "url": "https://higgsfield.ai/@higgsfield.studio/projects/kok-boru",
+  "duration": 20,
+  "gens": 2693,
+  "credits": 345038,
+  "stack": [],
+  "n_video": 2664,
+  "n_image": 52,
+  "method": {
+   "elements": 0,
+   "still_ref": 100,
+   "start_frame": 0,
+   "end_frame": 0,
+   "video_ref": 0,
+   "audio_ref": 0,
+   "multi_shot": 92,
+   "video_edit": 0,
+   "text_only": 0,
+   "audio_on": 99,
+   "draft": 0
+  },
+  "combos": [
+   [
+    "still_ref",
+    100
+   ]
+  ],
+  "continue_pct": 0,
+  "img_per_clip": 4,
+  "dur_med": 15,
+  "dur_hist": [
+   [
+    5,
+    84
+   ],
+   [
+    7,
+    29
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    10,
+    52
+   ],
+   [
+    14,
+    40
+   ],
+   [
+    15,
+    2451
+   ]
+  ],
+  "prompt_med": 10960,
+  "el_avg": 0.0,
+  "res": [
+   [
+    "1080p",
+    2663
+   ],
+   [
+    "4k",
+    1
+   ]
+  ],
+  "heads": [
+   "CHARACTER TAGS",
+   "HARD CUT TO",
+   "CHARACTERS"
+  ],
+  "elements": [],
+  "n_elements": 0,
+  "folders": [
+   [
+    "FULL10MIN",
+    0
+   ],
+   [
+    "Project Brief",
+    1
+   ],
+   [
+    "SH01",
+    40
+   ],
+   [
+    "SH02",
+    64
+   ],
+   [
+    "SH03",
+    194
+   ],
+   [
+    "SH04",
+    41
+   ],
+   [
+    "SH05",
+    76
+   ],
+   [
+    "SH06",
+    151
+   ],
+   [
+    "SH07",
+    55
+   ],
+   [
+    "SH08",
+    84
+   ],
+   [
+    "SH09",
+    461
+   ],
+   [
+    "SH10",
+    80
+   ],
+   [
+    "Персонаэи",
+    0
+   ]
+  ],
+  "n_folders": 13,
+  "vid_models": [
+   [
+    "seedance_2_0",
+    2656
+   ],
+   [
+    "cinematic_studio_video_3_5",
+    8
+   ]
+  ],
+  "img_models": [
+   [
+    "nano_banana_flash",
+    28
+   ],
+   [
+    "seedream_v4_5",
+    12
+   ],
+   [
+    "gpt_image_2",
+    12
+   ]
+  ],
+  "img_ref_pct": 100,
+  "uploads": [],
+  "dialogue_pct": 0,
+  "langs": []
+ }
+]

@@ -111,7 +111,7 @@ details[open] summary{margin-bottom:8px}
 <div class="wrap">
   <header class="top">
     <h1>Higgsfield winners board</h1>
-    <p>34 film pemenang Global Film Festival dan Talent Contest 2026. Metode tiap film dihitung dari aset proyek publiknya di Higgsfield: 9.758 klip video dan 21.744 gambar. Ketik kasusmu di Detektor untuk melihat campuran metode yang cocok.</p>
+    <p>34 film pemenang Global Film Festival dan Talent Contest 2026, ditambah 12 proyek Higgsfield Originals. Metode tiap film dihitung dari aset proyek publiknya di Higgsfield: 9.758 klip video dan 21.744 gambar dari para pemenang, dan sekitar 169.000 klip dari Originals. Ketik kasusmu di Detektor untuk melihat campuran metode yang cocok.</p>
   </header>
 </div>
 <nav class="tabs" aria-label="Bagian"><div class="wrap">
@@ -327,7 +327,7 @@ POSITIVE LOCKS / CONSTRAINTS
 
 /* ---------- winners ---------- */
 function films(){
-  const cs=['Semua','Global Film Festival','Talent Contest'];
+  const cs=['Semua','Global Film Festival','Talent Contest','Higgsfield Originals'];
   $('#filters').innerHTML=cs.map(c=>`<button class="chip" data-f="${c}" aria-pressed="${c===filt}">${c}</button>`).join('');
   $('#legend1').innerHTML=legend();
   $('#films').innerHTML=D.filter(r=>filt==='Semua'||r.contest===filt).map(r=>`<button class="film" data-open="${r.tid}">
@@ -381,7 +381,7 @@ function openFilm(tid){
 
 /* ---------- patterns ---------- */
 const COLS=[['name','Film'],['award','Penghargaan'],['elements','Elements'],['still_ref','Gbr ref'],['continue_pct','Sambung'],['video_ref','Vid ref'],['start_frame','Start'],['end_frame','End'],['multi_shot','Multi-shot'],['dialogue_pct','Dialog'],['dur_med','Klip (dtk)'],['prompt_med','Prompt (kar)'],['gens','Generasi'],['credits','Kredit']];
-const val=(r,k)=>k in r?r[k]:r.method[k];
+const val=(r,k)=>k in r.method?r.method[k]:r[k];
 function heat(v,c){return `style="background:color-mix(in srgb, ${c} ${Math.round(v*0.55)}%, transparent)"`}
 function table(){
   const rows=[...D].sort((a,b)=>{const x=sortK==='rank'?D.indexOf(a):val(a,sortK),y=sortK==='rank'?D.indexOf(b):val(b,sortK);return (x>y?1:x<y?-1:0)*sortDir});
@@ -392,9 +392,10 @@ function table(){
     return hc[c[0]]?`<td class="h" ${heat(v,hc[c[0]])}>${v}</td>`:`<td>${fmt(v)}</td>`}).join('')+'</tr>').join('')+'</tbody>';
 }
 function patterns(){
-  const tv=D.reduce((a,r)=>a+r.n_video,0), ti=D.reduce((a,r)=>a+r.n_image,0), w=k=>Math.round(D.reduce((a,r)=>a+val(r,k)*r.n_video,0)/tv);
-  const med=k=>{const a=D.map(r=>val(r,k)).sort((x,y)=>x-y);return (a[16]+a[17])/2};
-  const cnt=f=>D.filter(f).length;
+  const ALL=D; const W=ALL.filter(r=>r.contest!=='Higgsfield Originals'), OR=ALL.filter(r=>r.contest==='Higgsfield Originals');
+  const tv=W.reduce((a,r)=>a+r.n_video,0), ti=W.reduce((a,r)=>a+r.n_image,0), w=k=>Math.round(W.reduce((a,r)=>a+val(r,k)*r.n_video,0)/tv);
+  const med=k=>{const a=W.map(r=>val(r,k)).sort((x,y)=>x-y);return (a[16]+a[17])/2};
+  const cnt=f=>W.filter(f).length;
   $('#aggtiles').innerHTML=[[fmt(tv),'klip video dianalisis'],[fmt(ti),'gambar dianalisis'],[w('still_ref')+'%','klip dengan gambar referensi'],[w('elements')+'%','klip dengan Elements'],[w('start_frame')+'%','klip dengan start frame'],[Math.round(med('dur_med'))+' dtk','durasi klip (tengah)'],[fmt(Math.round(med('gens'))),'generasi per film (tengah)'],[fmt(Math.round(med('credits'))),'kredit per film (tengah)']].map(t=>`<div class="tile"><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
   $('#findings').innerHTML=[
    `Gambar referensi adalah cara yang paling umum: ${cnt(r=>r.method.still_ref>=50)} dari 34 film memakainya di separuh klip atau lebih.`,
@@ -404,7 +405,8 @@ function patterns(){
    `Tidak ada satu cara yang menang. Juara 1 Festival memakai Elements di 99% klip, juara 1 Talent tidak memakai Elements sama sekali dan melampirkan sekitar 4 gambar per klip.`,
    `Seedance 2.5 membuat sekitar 94% klip video. Sepertiga klip dibuat di 480p dan sepertiga di 720p. Audio menyala di ${w('audio_on')}% klip.`,
    `Prompt video panjang: nilai tengah per film ${fmt(Math.round(med('prompt_med')))} karakter. Banyak tim menulis prompt dalam bahasa Mandarin atau Jepang.`,
-   `Jumlah generasi sangat beragam: dari ${fmt(Math.min(...D.map(r=>r.gens)))} sampai ${fmt(Math.max(...D.map(r=>r.gens)))} per film.`
+   `Jumlah generasi sangat beragam: dari ${fmt(Math.min(...W.map(r=>r.gens)))} sampai ${fmt(Math.max(...W.map(r=>r.gens)))} per film.`
+   ,`Proyek studio Higgsfield sendiri (${OR.length} Originals, ${fmt(OR.reduce((a,r)=>a+r.n_video,0))} klip, tidak ikut dihitung di angka di atas) menunjukkan pola yang sama: ${OR.filter(r=>r.method.still_ref>=70).length} proyek memakai gambar referensi di 70% klip atau lebih, dan start frame maupun end frame hampir tidak dipakai (paling tinggi ${Math.max(...OR.map(r=>Math.max(r.method.start_frame,r.method.end_frame)))}%). Hell Grind, film 96 menit, dibuat dari ${fmt((OR.find(r=>/HELL/i.test(r.name))||{}).n_video||0)} klip.`
   ].map(x=>`<li>${x}</li>`).join('');
   table();
   $('#when').innerHTML='<thead><tr><th>Kebutuhan</th><th style="text-align:left">Metode</th><th style="text-align:left">Contoh pemenang</th></tr></thead><tbody>'+[
