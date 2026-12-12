@@ -16,12 +16,12 @@
 </p>
 
 <p align="center">
-  <a href="#-install-in-10-seconds">Install</a> ·
-  <a href="#-what-it-does">What it does</a> ·
-  <a href="#-the-workflow">Workflow</a> ·
-  <a href="#-what-we-found">Findings</a> ·
-  <a href="#-whats-inside">Contents</a> ·
-  <a href="#-faq">FAQ</a>
+  <a href="#install-in-10-seconds">Install</a> ·
+  <a href="#what-it-does">What it does</a> ·
+  <a href="#the-workflow">Workflow</a> ·
+  <a href="#what-we-found">Findings</a> ·
+  <a href="#whats-inside">Contents</a> ·
+  <a href="#faq">FAQ</a>
 </p>
 
 ---
@@ -34,7 +34,7 @@ Then we packed it into a **Claude Code plugin**. Install it, tell Claude what yo
 
 ---
 
-## ⚡ Install in 10 seconds
+## Install in 10 seconds
 
 In Claude Code:
 
@@ -54,7 +54,7 @@ Claude loads the `higgsfield-film-bible` skill by itself. You can also call it d
 
 ---
 
-## 🧠 What it does
+## What it does
 
 **It detects the right method for your case.** Describe your film, ad or scene, and the skill tells you which approach fits, with evidence from real winners. Most winners are hybrids, so the answer is usually a mix.
 
@@ -66,13 +66,13 @@ Claude loads the `higgsfield-film-bible` skill by itself. You can also call it d
 
 ---
 
-## 🎞️ The workflow
+## The workflow
 
 <p align="center"><img src="assets/panel-workflow.webp" alt="Seven-step workflow: script, image assets, lock identity, scene stills, video, continue and fix, finish" width="100%"></p>
 
 ---
 
-## 📊 What we found
+## What we found
 
 <p align="center"><img src="assets/panel-numbers.webp" alt="Share of 9,758 winning video clips by method: still reference 63%, Elements 50%, multi-shot 35%, video reference 24%, start frame 5%, end frame 1%" width="100%"></p>
 
@@ -91,7 +91,7 @@ And from Higgsfield's own studio productions (**Originals**), the same picture a
 
 ---
 
-## 📦 What's inside
+## What's inside
 
 | What | Where |
 |---|---|
@@ -118,7 +118,7 @@ python3 scripts/fetch_project.py nue_nue listen-to-meh
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 **Do I need a Higgsfield account?** To generate, yes. To read the methods, prompts and numbers, no.
 
@@ -130,20 +130,20 @@ python3 scripts/fetch_project.py nue_nue listen-to-meh
 
 **Will the numbers go stale?** Models, prices and limits change. The method shares are a snapshot from 12 December 2026; check the live model list before spending credits.
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] 34 contest winners: methods, stack and sample prompts
 - [x] Method detector skill and dashboard
 - [ ] Higgsfield Originals (Hell Grind, Cully Hill Boys, Zephyr and more) as a second data set
 - [ ] English versions of the reference notes
 
-## 🤝 Contributing
+## Contributing
 
 Found a mistake in a number, or a film that should be here? Open an issue with the project link. Pull requests that add measured data (not opinions) are welcome.
 
 ---
 
-## 🙏 Credits and fair use
+## Credits and fair use
 
 All numbers were measured from **public project assets on higgsfield.ai** on 12 December 2026. Sample prompts belong to their creators and are shown with the creator's name and a link to the original project, for learning purposes.
 
